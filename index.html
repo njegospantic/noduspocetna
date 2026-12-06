@@ -94,7 +94,7 @@ label{display:block;font-size:.82rem;color:var(--mut);margin-bottom:10px}
 #arch button::before{content:"";position:absolute;right:100%;top:50%;width:22px;border-top:2px dashed var(--a)}#arch button span{color:var(--a);font-weight:700}
 #arch button.new{animation:pop .35s}#arch p{margin-left:22px;color:var(--mut)}.when-n{color:var(--mut);font-size:.88rem;margin:8px 0 16px}
 details{border-bottom:1px solid var(--line);padding-block:18px}summary{cursor:pointer;font:700 1.1rem var(--d)}details p{color:var(--mut);margin-top:10px;max-width:70ch}
-.fmore{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:30px;padding:20px 24px;background:var(--panel);border:1px solid var(--line);border-radius:16px}.fmore span{color:var(--mut);flex:1;min-width:200px}#fg{margin-top:26px}#fl{margin-top:22px}textarea.f{min-height:120px;resize:vertical}
+.fmore{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:30px;padding:20px 24px;background:var(--panel);border:1px solid var(--line);border-radius:16px}.fmore span{color:var(--mut);flex:1;min-width:200px}#fg{margin-top:26px}#fl{margin-top:22px}textarea.f{min-height:120px;resize:vertical}#cd{min-height:200px}#copy{margin-top:6px}.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}.frow>*{min-width:0}@media(max-width:420px){.frow{grid-template-columns:1fr;gap:0}}
 .nlogo{display:block;width:auto;overflow:visible}.logo .nlogo{height:34px}
 .run{stroke-dasharray:22 78;animation:run 6s linear infinite}.nb .run{animation-direction:reverse}@keyframes run{to{stroke-dashoffset:-100}}
 @media(prefers-reduced-motion:reduce){.run{display:none}}
@@ -198,10 +198,10 @@ footer{padding-block:36px 20px}.fcta{padding-bottom:24px}.fgrid{padding-block:24
 </div></section>
 
 <section id="kontakt"><div class="wrap"><span class="tag">Kontakt</span><h2>Povežimo prvi čvor</h2>
-<div class="two"><div><label>Vaše ime<input class="f" id="nm"></label><label>Vaš telefon ili e-mail<input class="f" id="ct"></label><button class="btn p" id="copy">Kopiraj upit</button> <span id="cmsg" role="status"></span>
+<div class="two"><div><div class="frow"><label>Ime<input class="f" id="nm" autocomplete="given-name"></label><label>Prezime<input class="f" id="ln" autocomplete="family-name"></label></div><label>Telefon<input class="f" id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="+387 6x xxx xxx"></label><label>Opis<textarea class="f" id="cd" placeholder="Opišite šta vam treba, što više detalja to bolje"></textarea></label><button class="btn p" id="copy">Kopiraj upit</button> <span id="cmsg" role="status"></span>
 <p class="lead">Kopirajte upit i pošaljite ga na e-mail ili Viber ispod. Ponudu šaljemo u roku od 24 sata od upita.</p>
 <p class="info">E-mail: <a href="mailto:info@nodus.com">info@nodus.com</a><br>Telefon: <a href="tel:+38766735656">+387 66 735 656</a><br>Viber: <a href="viber://chat?number=%2B38766735656">+387 66 735 656</a><br>Adresa: Vuka Karadžića 120</p></div>
-<textarea class="f" id="sum" readonly aria-label="Sažetak upita" style="min-height:280px;font-family:var(--m);font-size:.85rem"></textarea></div>
+<textarea class="f" id="sum" readonly aria-label="Sažetak upita" style="min-height:420px;font-family:var(--m);font-size:.85rem"></textarea></div>
 </div></section>
 </main>
 
@@ -305,8 +305,8 @@ function build(){const a=$('#arch');a.innerHTML='';$('#core').textContent=kind;
 sel.forEach(f=>{const b=document.createElement('button');b.type='button';b.textContent=f;b.setAttribute('aria-label','Ukloni: '+f);if(!shown.has(f))b.className='new';const x=document.createElement('span');x.textContent='×';x.setAttribute('aria-hidden','true');b.append(x);b.onclick=()=>{sel.delete(f);feats();build()};a.append(b)});
 if(!sel.size)a.innerHTML='<p>Izaberite stavke u drugom koraku.</p>';shown=new Set(sel);
 $('#cnt').textContent='izabrano: '+sel.size;$('#wn').textContent=when?'Rok: '+when:'Rok nije izabran.';summary()}
-function summary(){$('#sum').value=`Upit za Nodus Sisteme\n\nProjekat: ${kind}\nUključiti: ${[...sel].join(', ')||'još nije izabrano'}\nRok: ${when||'-'}\nOpis: ${$('#idea').value||'-'}\n\nIme: ${$('#nm').value||'-'}\nKontakt: ${$('#ct').value||'-'}`}
-['#idea','#nm','#ct'].forEach(s=>$(s).addEventListener('input',summary));build();
+function summary(){$('#sum').value=`Upit za Nodus Sisteme\n\nProjekat: ${kind}\nUključiti: ${[...sel].join(', ')||'još nije izabrano'}\nRok: ${when||'-'}\nOpis: ${$('#idea').value||'-'}\n\nIme i prezime: ${[$('#nm').value,$('#ln').value].map(s=>s.trim()).filter(Boolean).join(' ')||'-'}\nTelefon: ${$('#ph').value||'-'}\nPoruka: ${$('#cd').value||'-'}`}
+['#idea','#nm','#ln','#ph','#cd'].forEach(s=>$(s).addEventListener('input',summary));build();
 function addOwn(){const v=$('#own').value.trim();if(!v)return $('#own').focus();sel.add(v);$('#own').value='';feats();build()}
 $('#add').onclick=addOwn;$('#own').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();addOwn()}};
 $('#send').onclick=()=>$('#kontakt').scrollIntoView({behavior:calm?'auto':'smooth'});
