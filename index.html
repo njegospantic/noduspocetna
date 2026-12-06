@@ -64,7 +64,7 @@ label{display:block;font-size:.82rem;color:var(--mut);margin-bottom:10px}
 .meter{height:12px;background:var(--panel2);border-radius:9px;overflow:hidden;margin:12px 0}.meter span{display:block;height:100%;width:0;background:linear-gradient(90deg,#d9a441,#e8505b);transition:width .4s}
 .paper{background:#fff;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:24px;font-size:.86rem;transform:rotate(.6deg);align-self:start;overflow-wrap:anywhere}
 .paper mark{background:#dfe3ff;color:inherit;padding:0 3px}
-.big{font:800 2.2rem var(--d)}.chips.left{justify-content:flex-start;margin-top:12px}.abinfo{margin-top:18px;color:var(--mut)}
+.projs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:34px}.proj{position:relative;display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:16px;padding:22px 52px 22px 22px;background:var(--panel);text-decoration:none;transition:transform .2s,border-color .2s,background .2s}.proj b{font:800 1.3rem var(--d)}.proj small{color:var(--mut);font-size:.9rem}.proj .arr{position:absolute;top:18px;right:20px;font-size:1.4rem;color:var(--a);transition:transform .2s}.proj:hover{border-color:var(--a);background:var(--panel2);transform:translateY(-3px)}.proj:hover .arr{transform:translate(3px,-3px)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.chip.ext{text-decoration:none;color:inherit;font-weight:700;border-color:var(--a)}.chip.ext:hover{background:var(--panel2)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.chip.ext{text-decoration:none;color:inherit;font-weight:700;border-color:var(--a)}.chip.ext:hover{background:var(--panel2)}.big{font:800 2.2rem var(--d)}.chips.left{justify-content:flex-start;margin-top:12px}.abinfo{margin-top:18px;color:var(--mut)}
 .goods{display:grid;gap:8px}.goods .btn{text-align:left;border-radius:12px}
 .mini{--c:#2f6bff;border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;align-self:start;overflow-wrap:anywhere}.mt{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;padding:12px 16px;font-size:.78rem}.mt b{color:var(--c)}
 .mh{background:var(--c);color:#fff;padding:34px 20px;transition:background .3s}.mh strong{font:800 1.9rem/1.1 var(--d);display:block}.mh p{margin:8px 0 16px}.mh i{font-style:normal;font-weight:700;font-size:.82rem;background:#fff;color:var(--c);border-radius:99px;padding:7px 14px;display:inline-block}
@@ -140,48 +140,20 @@ dialog{background:var(--panel);color:var(--fg);border:1px solid var(--a);border-
 
 <section id="resenja"><div class="wrap">
 <span class="tag">Naše usluge na delu</span><h2>Pogledajte šta pravimo</h2>
-<p class="lead">Počnite od naše platforme autobih.ba, pa isprobajte demo primere. Podaci u demo primerima su izmišljeni i ništa se ne šalje.</p>
+<p class="lead">Kartice sa strelicom vode do naših projekata i otvaraju se u novom tabu. Automatizacija je demo primer sa izmišljenim podacima.</p>
 <div class="tabs" role="tablist">
-<button class="chip" role="tab" aria-selected="true" data-t="0">autobih.ba</button>
-<button class="chip" role="tab" aria-selected="false" data-t="1">Web sajt</button>
-<button class="chip" role="tab" aria-selected="false" data-t="2">Online prodavnica</button>
-<button class="chip" role="tab" aria-selected="false" data-t="3">Tehnički pregled</button>
-<button class="chip" role="tab" aria-selected="false" data-t="4">Automatizacija</button>
-<button class="chip" role="tab" aria-selected="false" data-t="5">Procena štete</button>
-<button class="chip" role="tab" aria-selected="false" data-t="6">Ugovor o prodaji</button>
+<a class="chip ext" href="https://autobih.ba" target="_blank" rel="noopener">autobih.ba<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
+<a class="chip ext" href="https://tehnicki.app" target="_blank" rel="noopener">Tehnički pregled<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
+<a class="chip ext" href="https://vercel.com/njegos1/prodavnica/2jJxyU1Vh81nTPWWmxoiAP1PUCPA" target="_blank" rel="noopener">Online prodavnica<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
+<a class="chip ext" href="https://ugovori-rho.vercel.app/" target="_blank" rel="noopener">Ugovor o prodaji<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
+<a class="chip ext" href="https://procjenasteteapp.vercel.app/" target="_blank" rel="noopener">Procena štete<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
+<a class="chip ext" id="selflink" href="#" target="_blank" rel="noopener">Web sajt<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
+<button class="chip" role="tab" aria-selected="true" data-t="0">Automatizacija</button>
 </div>
-<div class="win"><div class="bar"><i></i><i></i><i></i><span id="url">autobih.ba</span><em id="mode">naša platforma</em></div>
+<div class="win"><div class="bar"><i></i><i></i><i></i><span id="url">tok-posla</span><em>demo</em></div>
 
-<div class="pane p"><div><span class="tag">Naša platforma</span><h3 class="big">autobih.ba</h3><p class="lead">Auto oglasnik za Bosnu i Hercegovinu: oglasi, izdvojene i snižene ponude, imenik firmi, korisnički nalozi i poruke.</p><br><a class="btn p" href="https://autobih.ba" target="_blank" rel="noopener">Otvori autobih.ba</a></div>
-<div class="out"><b>Šta možete naći</b><div class="chips left" id="abcat"></div><p class="abinfo" id="abtxt" aria-live="polite"></p></div></div>
-<div class="pane p" hidden><div><h3>Vaš sajt, uživo</h3><br><label>Naziv firme<input class="f" id="sn" placeholder="Moja firma" maxlength="30"></label><label>Delatnost<input class="f" id="sd" placeholder="npr. pekara, salon, autoservis" maxlength="40"></label><b>Boja</b><div class="chips left" id="sc"></div></div>
-<div class="mini" id="mini"><div class="mt"><b data-sn></b><span>Početna · Usluge · Kontakt</span></div><div class="mh"><strong data-sn></strong><p data-sd></p><i>Kontaktirajte nas</i></div><div class="mg"><span></span><span></span><span></span></div></div></div>
-<div class="pane p" hidden><div><h3>Online prodavnica</h3><p class="lead">Dodajte artikle u korpu. Proizvodi i cene su izmišljeni primeri.</p><br><div id="goods" class="goods"></div></div>
-<div class="out" aria-live="polite"><span class="tag">Korpa</span><div class="big" id="total">0 KM</div><div id="cart">Korpa je prazna.</div><br><button type="button" class="btn" id="empty">Isprazni korpu</button></div></div>
-<div class="pane p" hidden><div><h3>Zakažite termin za 20 sekundi</h3><br>
-<label>Registarska oznaka<input class="f" id="plate" placeholder="A00-B-000"></label>
-<label>Dan<select class="f" id="day"><option>Ponedeljak</option><option>Utorak</option><option>Sreda</option></select></label>
-<div class="slots" id="slots"></div></div>
-<div class="out" id="ticket" aria-live="polite"></div></div>
-<div class="pane p" hidden><div><h3>Jedan upit, bez ručnog rada</h3><p class="lead">Pokrenite tok i gledajte kako upit klijenta prolazi kroz firmu.</p><br><button class="btn p" id="run">Pokreni tok</button></div>
+<div class="pane p"><div><h3>Jedan upit, bez ručnog rada</h3><p class="lead">Pokrenite tok i gledajte kako upit klijenta prolazi kroz firmu. Ponuda za vaš posao stiže u roku od 24 sata.</p><br><button class="btn p" id="run">Pokreni tok</button></div>
 <div class="flow" id="flow" aria-live="polite"></div></div>
-<div class="pane p" hidden><div><h3>Označite oštećene delove</h3><p class="lead">Svaki klik pojačava stepen oštećenja.</p><br>
-<svg class="car" viewBox="0 0 220 380" role="group" aria-label="Automobil odozgo">
-<path class="part" tabindex="0" data-n="Prednji branik" d="M45 40Q110 0 175 40L170 62H50Z"/>
-<rect class="part" tabindex="0" data-n="Hauba" x="52" y="68" width="116" height="72" rx="10"/>
-<path class="part" tabindex="0" data-n="Vetrobran" d="M58 146H162L150 188H70Z"/>
-<rect class="part" tabindex="0" data-n="Krov" x="70" y="194" width="80" height="70" rx="8"/>
-<rect class="part" tabindex="0" data-n="Leva vrata" x="22" y="146" width="30" height="124" rx="8"/>
-<rect class="part" tabindex="0" data-n="Desna vrata" x="168" y="146" width="30" height="124" rx="8"/>
-<rect class="part" tabindex="0" data-n="Gepek" x="52" y="276" width="116" height="52" rx="10"/>
-<path class="part" tabindex="0" data-n="Zadnji branik" d="M50 334H170L175 352Q110 382 45 352Z"/></svg></div>
-<div class="out" aria-live="polite"><span class="tag">Obim štete (ilustrativno)</span><div class="big" id="dmg">0%</div><div class="meter"><span id="dbar"></span></div><div id="dlist">Kliknite na deo automobila.</div></div></div>
-<div class="pane p" hidden><div><h3>Ugovor se piše dok kucate</h3><br>
-<label>Prodavac<input class="f c" id="c1" placeholder="Ime i prezime"></label>
-<label>Kupac<input class="f c" id="c2" placeholder="Ime i prezime"></label>
-<label>Vozilo<input class="f c" id="c3" placeholder="Marka, model, godište"></label>
-<label>Cena (KM)<input class="f c" id="c4" inputmode="numeric" placeholder="0"></label></div>
-<div class="paper"><b>UGOVOR O KUPOPRODAJI VOZILA</b> (primer, nije pravni dokument)<p style="margin-top:14px">Prodavac <mark data-o="c1"></mark> prodaje, a kupac <mark data-o="c2"></mark> kupuje vozilo <mark data-o="c3"></mark> po ceni od <mark data-o="c4"></mark> KM.</p><p style="margin-top:34px">Prodavac: ____________<br><br>Kupac: ____________</p></div></div>
 </div></div></section>
 
 <section id="usluge"><div class="wrap">
@@ -221,14 +193,14 @@ dialog{background:var(--panel);color:var(--fg);border:1px solid var(--a);border-
 
 <section id="kontakt"><div class="wrap"><span class="tag">Kontakt</span><h2>Povežimo prvi čvor</h2>
 <div class="two"><div><label>Vaše ime<input class="f" id="nm"></label><label>Vaš telefon ili e-mail<input class="f" id="ct"></label><button class="btn p" id="copy">Kopiraj upit</button> <span id="cmsg" role="status"></span>
-<p class="lead">Kopirajte upit i pošaljite ga na e-mail ili Viber ispod.</p>
+<p class="lead">Kopirajte upit i pošaljite ga na e-mail ili Viber ispod. Ponudu šaljemo u roku od 24 sata od upita.</p>
 <p class="info">E-mail: <a href="mailto:info@nodus.com">info@nodus.com</a><br>Telefon: <a href="tel:+38766735656">+387 66 735 656</a><br>Viber: <a href="viber://chat?number=%2B38766735656">+387 66 735 656</a><br>Adresa: Vuka Karadžića 120</p></div>
 <textarea class="f" id="sum" readonly aria-label="Sažetak upita" style="min-height:280px;font-family:var(--m);font-size:.85rem"></textarea></div>
 </div></section>
 </main>
 
 <footer><div class="wrap">
-<div class="fcta"><h2>Imate ideju? Javite nam se.</h2><a class="btn p" href="#kontakt">Pošaljite upit</a></div>
+<div class="fcta"><div><h2>Imate ideju? Javite nam se.</h2><p>Ponuda stiže u roku od 24 sata od upita.</p></div><a class="btn p" href="#kontakt">Pošaljite upit</a></div>
 <div class="fgrid">
 <div><svg class="nlogo" viewBox="234 215 758 210" role="img" aria-label="Nodus"><g class="lk na"><mask id="na2" maskUnits="userSpaceOnUse" x="200" y="190" width="280" height="260"><rect x="200" y="190" width="280" height="260" fill="#fff"/><rect x="340" y="257" width="62" height="47" fill="#000"/></mask><rect mask="url(#na2)" x="248.7" y="230.6" width="129.4" height="129.4" rx="39" fill="none" stroke="#0a2a66" stroke-width="22"/><rect mask="url(#na2)" x="248.7" y="230.6" width="129.4" height="129.4" rx="39" class="run" pathLength="100" fill="none" stroke="#7ea6ff" stroke-width="22"/></g><g class="lk nb"><mask id="nb2" maskUnits="userSpaceOnUse" x="200" y="190" width="280" height="260"><rect x="200" y="190" width="280" height="260" fill="#fff"/><rect x="274" y="336" width="62" height="47" fill="#000"/></mask><rect mask="url(#nb2)" x="298" y="280" width="129.4" height="129.4" rx="39" fill="none" stroke="#2f6bff" stroke-width="22"/><rect mask="url(#nb2)" x="298" y="280" width="129.4" height="129.4" rx="39" class="run" pathLength="100" fill="none" stroke="#bcd0ff" stroke-width="22"/></g><image id="wm2" x="510" y="215" width="482" height="210"/></svg><p>Izrada aplikacija i tehnička rešenja. Od ideje do podrške na jednom mestu.</p></div>
 <div><h4>Usluge</h4><ul><li><button type="button" data-ask="Izrada aplikacija">Izrada aplikacija</button></li><li><button type="button" data-ask="IT podrška za firme">IT podrška</button></li><li><button type="button" data-ask="Hosting i obrada podataka">Hosting</button></li><li><button type="button" data-ask="Dizajn logotipa i identiteta">Dizajn</button></li><li><button type="button" data-ask="Marketing i društvene mreže">Marketing</button></li><li><a href="#usluge">Sve usluge</a></li></ul></div>
@@ -265,30 +237,13 @@ const words=['rade umesto vas','štede vaše vreme','ne prave redove','rastu sa 
 function type(){ci+=dir;$('#rot').textContent=words[wi].slice(0,ci)||' ';let t=dir>0?65:30;if(dir>0&&ci>=words[wi].length){dir=-1;t=2200}else if(ci<=0){dir=1;wi=(wi+1)%words.length}setTimeout(type,t)}
 if(!calm)setTimeout(type,2400);
 /* demo tabovi */
-const urls=['autobih.ba','vas-sajt','prodavnica','zakazivanje','tok-posla','procena-stete','ugovor'];
-$$('[data-t]').forEach(b=>b.onclick=()=>{$$('[data-t]').forEach(x=>x.setAttribute('aria-selected',x===b));$$('.pane.p').forEach((p,i)=>p.hidden=i!=b.dataset.t);$('#url').textContent=urls[b.dataset.t];$('#mode').textContent=+b.dataset.t?'demo':'naša platforma'});
-const AB={'Automobili':'Oglasi za vozila, sa pretragom.','Felge':'Poseban odeljak za felge.','Gume':'Oglasi za gume.','Dijelovi':'Auto dijelovi na jednom mestu.','Oprema':'Dodatna oprema za vozila.','Servisi':'Ponuda auto servisa.','Ostale usluge':'Druge usluge vezane za automobile.'};
-Object.keys(AB).forEach((k,n)=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=k;b.setAttribute('aria-pressed',!n);b.onclick=()=>{$$('#abcat .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#abtxt').textContent=AB[k]};$('#abcat').append(b)});$('#abtxt').textContent=AB['Automobili'];
-function mini(){$$('[data-sn]').forEach(e=>e.textContent=$('#sn').value||'Moja firma');$('[data-sd]').textContent=$('#sd').value||'Kratak opis vaše delatnosti'}
-$('#sn').oninput=$('#sd').oninput=mini;mini();
-[['Plava','#2f6bff'],['Tamnoplava','#0a2a66'],['Zelena','#12805c'],['Crvena','#c0392f']].forEach((c,n)=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=c[0];b.setAttribute('aria-pressed',!n);b.onclick=()=>{$$('#sc .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#mini').style.setProperty('--c',c[1])};$('#sc').append(b)});
-const goods=[['Tastatura',45],['Miš',25],['Slušalice',60]],cart=[0,0,0];
-function basket(){const sum=cart.reduce((a,q,n)=>a+q*goods[n][1],0);$('#total').textContent=sum+' KM';$('#cart').textContent=goods.map((g,n)=>cart[n]?g[0]+' × '+cart[n]:'').filter(Boolean).join(', ')||'Korpa je prazna.'}
-goods.forEach((g,n)=>{const b=document.createElement('button');b.type='button';b.className='btn';b.textContent=g[0]+' · '+g[1]+' KM  +';b.onclick=()=>{cart[n]++;basket()};$('#goods').append(b)});$('#empty').onclick=()=>{cart.fill(0);basket()};
-let slot='';
-function ticket(){$('#ticket').innerHTML='';const t=$('#ticket'),add=(c,x)=>{const e=document.createElement('div');e.className=c;e.textContent=x;t.append(e)};
-add('tag',slot?'Termin rezervisan (primer)':'Vaš termin');add('big',slot||'--:--');add('',$('#day').value+' · '+($('#plate').value||'registracija'));}
-function slots(){slot='';const k=$('#day').selectedIndex;$('#slots').innerHTML='';['08:00','08:30','09:00','09:30','10:00','11:00','12:30','14:00'].forEach((s,i)=>{const b=document.createElement('button');b.className='chip';b.textContent=s;b.disabled=(i+k)%3==1;b.onclick=()=>{slot=s;$$('#slots button').forEach(x=>x.setAttribute('aria-pressed',x===b));ticket()};$('#slots').append(b)});ticket()}
-$('#day').onchange=slots;$('#plate').oninput=ticket;slots();
-const steps=['Klijent popuni formu','Upit se upiše u bazu','Napravi se ponuda u PDF-u','Klijent dobije e-mail','Tim dobije zadatak','Podsetnik za tri dana'];
+const urls=['tok-posla'];
+$$('[data-t]').forEach(b=>b.onclick=()=>{$$('[data-t]').forEach(x=>x.setAttribute('aria-selected',x===b));$$('.pane.p').forEach((p,i)=>p.hidden=i!=b.dataset.t);$('#url').textContent=urls[b.dataset.t]});
+$('#selflink').href=location.href.split('#')[0];
+const steps=['Klijent popuni formu','Upit se upiše u bazu','Napravi se ponuda u PDF-u','Klijent dobije e-mail','Tim dobije zadatak','Ponuda za posao stiže u roku od 24 sata','Podsetnik za tri dana'];
 $('#flow').innerHTML=steps.map(s=>`<div class="step">${s}<b>čeka</b></div>`).join('');
 $('#run').onclick=async()=>{const btn=$('#run');btn.disabled=true;const s=$$('.step');s.forEach(e=>{e.classList.remove('on');e.lastChild.textContent='čeka'});for(const e of s){e.classList.add('on');e.lastChild.textContent='gotovo';await new Promise(r=>setTimeout(r,550))}btn.disabled=false;btn.textContent='Pokreni ponovo'};
-const parts=$$('.part');
-function hit(p){p.dataset.l=((+p.dataset.l||0)+1)%4;p.setAttribute('class','part'+(+p.dataset.l?' s'+p.dataset.l:''));
-const d=parts.filter(x=>+x.dataset.l),v=Math.round(d.reduce((a,x)=>a+ +x.dataset.l,0)/(parts.length*3)*100);$('#dmg').textContent=v+'%';$('#dbar').style.width=v+'%';
-$('#dlist').innerHTML=d.map(x=>x.dataset.n+': '+['','lakše','srednje','teže'][x.dataset.l]).join('<br>')||'Kliknite na deo automobila.'}
-parts.forEach(p=>{p.setAttribute('role','button');p.setAttribute('aria-label',p.dataset.n);p.onclick=()=>hit(p);p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();hit(p)}}});
-function paper(){$$('[data-o]').forEach(m=>m.textContent=$('#'+m.dataset.o).value||'__________')}$$('.c').forEach(i=>i.oninput=paper);paper();
+$('#selflink').href=location.href.split('#')[0];
 /* usluge */
 const S=[['Razvoj','Izrada aplikacija','Osnovna delatnost. Web i poslovne aplikacije, automatizacija i tehnička rešenja po meri.'],
 ['Razvoj','Web portali','Portali, oglasnici i platforme sa korisničkim nalozima.'],['Razvoj','Softver i igre','Izdavanje softvera i računarskih igara.'],
@@ -388,7 +343,7 @@ const extra=el('div','','mods more-m');const rest=K[kind].filter(f=>!sel.has(f))
 function addMod(f,b){sel.add(f);const s=el('span',f);mods.append(s);b.remove();feats();build();if(!extra.children.length)recl.hidden=true}
 rest.forEach(f=>{const b=el('button',f,'xtra');b.type='button';b.setAttribute('aria-label','Dodaj: '+f);b.onclick=()=>addMod(f,b);extra.append(b)});
 const recl=el('b','Preporučujemo da razmislite i o ovome (kliknite da dodate)');if(!rest.length)recl.hidden=true;
-const ol=el('ol');(DEV.includes(kind)?['Razgovor o detaljima','Prototip ekrana','Razvoj i testiranje','Pokretanje i podrška']:['Razgovor o potrebama','Predlog i ponuda','Izvođenje','Predaja i podrška']).forEach(s=>ol.append(el('li',s)));
+const ol=el('ol');(DEV.includes(kind)?['Razgovor o detaljima','Ponuda u roku od 24 sata','Prototip ekrana','Razvoj i testiranje','Pokretanje i podrška']:['Razgovor o potrebama','Predlog i ponuda (u roku od 24 sata)','Izvođenje','Predaja i podrška']).forEach(s=>ol.append(el('li',s)));
 const acts=el('div','','acts');[['Pripremi upit','btn p','#kontakt'],['Doradi skicu','btn','#projekat']].forEach(a=>{const b=el('button',a[0],a[1]);b.type='button';b.onclick=()=>go(a[2]);acts.append(b)});
 const x=el('button','Zatvori','btn');x.type='button';x.onclick=()=>{res.hidden=true;inp.value='';inp.focus()};acts.append(x);
 res.append(el('span','Prva skica: '+kind,'tag'),el('h3',t),el('b','Osnovni delovi ('+K[kind].n+')'),mods,recl,extra,el('b','Koraci'),ol,acts);res.scrollIntoView({behavior:calm?'auto':'smooth',block:'nearest'})},calm?0:1250)}
@@ -401,7 +356,7 @@ $('#wm2').setAttribute('href',$('#wm').getAttribute('href'));
 /* pitanja */
 const FAQ={'Početak':[
 ['Da li moram znati šta tačno želim?','Ne. Dovoljno je da opišete šta vas usporava u poslu ili šta želite da ponudite klijentima. Rešenje predlažemo mi, a vi birate šta vam odgovara.'],
-['Kako izgleda prvi razgovor?','Opišete nam problem svojim rečima. Mi postavljamo pitanja o poslu i korisnicima, a zatim dobijate predlog rešenja sa koracima i ponudu, pre nego što bilo šta počne.'],
+['Kako izgleda prvi razgovor?','Opišete nam problem svojim rečima. Mi postavljamo pitanja o poslu i korisnicima, a zatim dobijate predlog rešenja sa koracima i ponudu, pre nego što bilo šta počne. Ponuda stiže u roku od 24 sata od vašeg upita.'],
 ['Radite li samo aplikacije?','Izrada aplikacija je naša osnovna delatnost. Uz nju radimo web portale, online prodavnice, hosting, IT podršku, dizajn, marketing, video i foto, konsalting i edukaciju. Sve usluge su u sekciji iznad.'],
 ['Radite li sa klijentima van mog grada?','Da. Radimo online sa klijentima iz cele Bosne i Hercegovine i regiona. Sastanci idu na daljinu, a uživo po dogovoru.']],
 'Izrada':[
@@ -411,7 +366,7 @@ const FAQ={'Početak':[
 ['Možete li povezati novo rešenje sa onim što već koristim?','Često da. Pošaljite nam opis programa koje koristite, pa proverimo šta je moguće povezati.'],
 ['Imate li primere svog rada?','Da. Naša platforma je autobih.ba, auto oglasnik za Bosnu i Hercegovinu. Na ovoj stranici možete isprobati i demo primere.']],
 'Cena i vlasništvo':[
-['Koliko košta projekat?','Zavisi od obima i zahteva. Pošaljite sažetak iz konfiguratora, pa dobijate ponudu sa svim stavkama.'],
+['Koliko košta projekat?','Zavisi od obima i zahteva. Pošaljite upit ili sažetak iz konfiguratora, a ponudu sa svim stavkama dobijate u roku od 24 sata.'],
 ['Kako se plaća?','Način plaćanja dogovaramo za svaki projekat i upisujemo ga u ponudu pre početka rada.'],
 ['Čiji je izvorni kod nakon isporuke?','Vaš. Nakon isporuke izvorni kod pripada vama, kao klijentu.']],
 'Posle objave':[
