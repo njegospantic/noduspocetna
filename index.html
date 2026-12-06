@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
 /* Layout: čvor (nodus) kao motiv - mreža u heroju, potom demo, usluge, proces, konfigurator */
-:root{color-scheme:light;--bg:#ffffff;--panel:#f5f8ff;--panel2:#e6eeff;--line:#cbd9fb;--fg:#0a2a66;--mut:#3b559c;--a:#2f6bff;--b:#2459e0;--hot:#0a2a66;
+:root{color-scheme:light;--bg:#ffffff;--panel:#f5f8ff;--panel2:#e6eeff;--line:#cbd9fb;--fg:#0a2a66;--mut:#3b559c;--a:#2f6bff;--b:#2f6bff;--hot:#0a2a66;
 --d:"Bricolage Grotesque",system-ui,sans-serif;--t:"Manrope",system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--t)}
@@ -63,7 +63,7 @@ label{display:block;font-size:.82rem;color:var(--mut);margin-bottom:10px}
 .part:hover{fill:var(--line)}.part.s1{fill:#d9a441}.part.s2{fill:#ff8a4c}.part.s3{fill:#e8505b}
 .meter{height:12px;background:var(--panel2);border-radius:9px;overflow:hidden;margin:12px 0}.meter span{display:block;height:100%;width:0;background:linear-gradient(90deg,#d9a441,#e8505b);transition:width .4s}
 .paper{background:#fff;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:24px;font-size:.86rem;transform:rotate(.6deg);align-self:start;overflow-wrap:anywhere}
-.paper mark{background:#dfe3ff;color:inherit;padding:0 3px}
+.paper mark{background:#e6eeff;color:inherit;padding:0 3px}
 .step{background:linear-gradient(90deg,var(--panel2) calc(var(--f,0)*100%),transparent 0)}
 .projs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:34px}.proj{position:relative;display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:16px;padding:22px 52px 22px 22px;background:var(--panel);text-decoration:none;transition:transform .2s,border-color .2s,background .2s}.proj b{font:800 1.3rem var(--d)}.proj small{color:var(--mut);font-size:.9rem}.proj .arr{position:absolute;top:18px;right:20px;font-size:1.4rem;color:var(--a);transition:transform .2s}.proj:hover{border-color:var(--a);background:var(--panel2);transform:translateY(-3px)}.proj:hover .arr{transform:translate(3px,-3px)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.chip.ext{text-decoration:none;color:inherit;font-weight:700;border-color:var(--a)}.chip.ext:hover{background:var(--panel2)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.chip.ext{text-decoration:none;color:inherit;font-weight:700;border-color:var(--a)}.chip.ext:hover{background:var(--panel2)}.big{font:800 2.2rem var(--d)}.chips.left{justify-content:flex-start;margin-top:12px}.abinfo{margin-top:18px;color:var(--mut)}
 .goods{display:grid;gap:8px}.goods .btn{text-align:left;border-radius:12px}
@@ -229,8 +229,8 @@ const node=(x,y)=>({x,y,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45});
 function draw(){cx.clearRect(0,0,W,H);
 for(let i=0;i<N.length;i++){const a=N[i];if(!calm){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1}
 for(let j=i+1;j<N.length;j++){const b=N[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<125){cx.strokeStyle=`rgba(47,107,255,${(1-d/125)*.35})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
-const m=Math.hypot(a.x-M.x,a.y-M.y);if(m<180){cx.strokeStyle=`rgba(36,89,224,${1-m/180})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(M.x,M.y);cx.stroke()}
-cx.fillStyle=m<180?'#2459e0':'#2f6bff';cx.beginPath();cx.arc(a.x,a.y,m<180?3:1.8,0,7);cx.fill()}
+const m=Math.hypot(a.x-M.x,a.y-M.y);if(m<180){cx.strokeStyle=`rgba(47,107,255,${1-m/180})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(M.x,M.y);cx.stroke()}
+cx.fillStyle=m<180?'#2f6bff':'#2f6bff';cx.beginPath();cx.arc(a.x,a.y,m<180?3:1.8,0,7);cx.fill()}
 P=P.filter(p=>p.r<160);for(const p of P){p.r+=4;cx.strokeStyle=`rgba(10,42,102,${1-p.r/160})`;cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.stroke()}}
 let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
 (function loop(){if(vis)draw();if(!calm)requestAnimationFrame(loop)})();
