@@ -198,8 +198,8 @@ footer{padding-block:36px 20px}.fcta{padding-bottom:24px}.fgrid{padding-block:24
 </div></section>
 
 <section id="kontakt"><div class="wrap"><span class="tag">Kontakt</span><h2>Povežimo prvi čvor</h2>
-<div class="two"><div><div class="frow"><label>Ime<input class="f" id="nm" autocomplete="given-name"></label><label>Prezime<input class="f" id="ln" autocomplete="family-name"></label></div><label>Telefon<input class="f" id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="+387 6x xxx xxx"></label><label>Opis<textarea class="f" id="cd" placeholder="Opišite šta vam treba, što više detalja to bolje"></textarea></label><button class="btn p" id="copy">Kopiraj upit</button> <span id="cmsg" role="status"></span>
-<p class="lead">Kopirajte upit i pošaljite ga na e-mail ili Viber ispod. Ponudu šaljemo u roku od 24 sata od upita.</p>
+<div class="two"><div><div class="frow"><label>Ime<input class="f" id="nm" autocomplete="given-name"></label><label>Prezime<input class="f" id="ln" autocomplete="family-name"></label></div><label>Telefon<input class="f" id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="+387 6x xxx xxx"></label><label>Opis<textarea class="f" id="cd" placeholder="Opišite šta vam treba, što više detalja to bolje"></textarea></label><input type="text" id="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><button class="btn p" id="send" type="button">Pošalji upit</button> <button class="btn" id="copy" type="button">Kopiraj upit</button> <span id="cmsg" role="status" aria-live="polite"></span>
+<p class="lead">Upit stiže direktno nama na e-mail. Možete ga i kopirati i poslati preko Vibera ispod. Ponudu šaljemo u roku od 24 sata od upita.</p>
 <p class="info">E-mail: <a href="mailto:info@nodus.com">info@nodus.com</a><br>Telefon: <a href="tel:+38766735656">+387 66 735 656</a><br>Viber: <a href="viber://chat?number=%2B38766735656">+387 66 735 656</a><br>Adresa: Vuka Karadžića 120</p></div>
 <textarea class="f" id="sum" readonly aria-label="Sažetak upita" style="min-height:420px;font-family:var(--m);font-size:.85rem"></textarea></div>
 </div></section>
@@ -359,6 +359,12 @@ function submit(){const t=inp.value.trim();if(t)sketch(t);else{inp.focus();sugge
 $('#go').onclick=submit;inp.oninput=()=>{res.hidden=true;clearTimeout(timer);suggest()};inp.onfocus=()=>{if(res.hidden)suggest()};
 inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();submit()}if(e.key==='Escape')sug.hidden=true;if(e.key==='ArrowDown'){e.preventDefault();sug.querySelector('button')?.focus()}};
 $$('[data-ask]').forEach(b=>b.onclick=()=>{inp.value=b.dataset.ask;sketch(b.dataset.ask)});
+$('#send').onclick=async()=>{const b=$('#send'),m=$('#cmsg'),name=[$('#nm').value,$('#ln').value].map(s=>s.trim()).filter(Boolean).join(' '),phone=$('#ph').value.trim(),msg=$('#cd').value.trim();
+if(!name){m.textContent='Upišite ime.';$('#nm').focus();return}if(!phone&&!msg){m.textContent='Upišite telefon ili opis.';(phone?$('#cd'):$('#ph')).focus();return}
+if($('#hp').value)return;summary();b.disabled=true;b.textContent='Šaljem...';m.textContent='';
+try{const r=await fetch('https://formsubmit.co/ajax/nj.pantic@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'Novi upit sa sajta: '+name,_template:'box',_captcha:'false',Ime:name,Telefon:phone||'-',Upit:$('#sum').value})});const d=await r.json().catch(()=>({}));
+if(!r.ok||d.success===false||d.success==='false')throw 0;m.textContent='Hvala! Upit je poslat, javljamo se uskoro.';['#nm','#ln','#ph','#cd'].forEach(s=>$(s).value='');summary()}
+catch{m.textContent='Slanje nije uspelo. Kopirajte upit i pošaljite ga na e-mail ili Viber.'}finally{b.disabled=false;b.textContent='Pošalji upit'}};
 $('#copy').onclick=()=>{const fail=()=>{$('#sum').select();$('#cmsg').textContent='Tekst je označen, kopirajte ga.'};navigator.clipboard?navigator.clipboard.writeText($('#sum').value).then(()=>$('#cmsg').textContent='Upit je kopiran.',fail):fail()};
 $('#wm2').setAttribute('href',$('#wm').getAttribute('href'));
 /* pitanja */
