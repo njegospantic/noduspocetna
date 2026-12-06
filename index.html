@@ -93,7 +93,7 @@ label{display:block;font-size:.82rem;color:var(--mut);margin-bottom:10px}
 #arch button::before{content:"";position:absolute;right:100%;top:50%;width:22px;border-top:2px dashed var(--a)}#arch button span{color:var(--a);font-weight:700}
 #arch button.new{animation:pop .35s}#arch p{margin-left:22px;color:var(--mut)}.when-n{color:var(--mut);font-size:.88rem;margin:8px 0 16px}
 details{border-bottom:1px solid var(--line);padding-block:18px}summary{cursor:pointer;font:700 1.1rem var(--d)}details p{color:var(--mut);margin-top:10px;max-width:70ch}
-textarea.f{min-height:120px;resize:vertical}
+.fmore{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:30px;padding:20px 24px;background:var(--panel);border:1px solid var(--line);border-radius:16px}.fmore span{color:var(--mut);flex:1;min-width:200px}#fg{margin-top:26px}#fl{margin-top:22px}textarea.f{min-height:120px;resize:vertical}
 .nlogo{display:block;width:auto;overflow:visible}.logo .nlogo{height:34px}
 .run{stroke-dasharray:22 78;animation:run 6s linear infinite}.nb .run{animation-direction:reverse}@keyframes run{to{stroke-dashoffset:-100}}
 @media(prefers-reduced-motion:reduce){.run{display:none}}
@@ -109,7 +109,7 @@ dialog{background:var(--panel);color:var(--fg);border:1px solid var(--a);border-
 #sug{padding:6px;max-height:330px;overflow-y:auto}#sug button{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;background:none;border:0;border-radius:12px;padding:10px 14px;cursor:pointer}
 #sug button:hover,#sug button:focus{background:var(--panel2)}#sug small{font:.72rem var(--m);color:var(--a);align-self:center;text-align:right}
 #res{padding:22px;margin-top:16px;overflow-wrap:anywhere}#res h3{margin:4px 0 14px;font-size:1.5rem}
-.mods{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}.mods span{border:1px solid var(--a);border-radius:10px;padding:6px 12px;font:600 .8rem var(--m);animation:pop .4s backwards}
+.mods{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}.mods .xtra{border:1px dashed var(--a);background:none;border-radius:10px;padding:6px 12px;font:600 .8rem var(--m);color:var(--a);cursor:pointer}.mods .xtra:hover{background:var(--panel2)}.mods span{border:1px solid var(--a);border-radius:10px;padding:6px 12px;font:600 .8rem var(--m);animation:pop .4s backwards}
 @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.9)}}
 .load{height:8px;background:var(--panel2);border-radius:9px;overflow:hidden;margin-top:12px}.load i{display:block;height:100%;background:var(--a);animation:fill 1.2s ease-in-out forwards}@keyframes fill{from{width:0}to{width:100%}}
 #res ol{margin:6px 0 18px;padding-left:20px;color:var(--mut)}.acts{display:flex;flex-wrap:wrap;gap:8px}
@@ -214,11 +214,9 @@ dialog{background:var(--panel);color:var(--fg);border:1px solid var(--a);border-
 <div class="acts"><button type="button" class="btn p" id="send">Pripremi upit</button><button type="button" class="btn" id="reset">Počni ispočetka</button></div></div></div></div>
 </div></section>
 
-<section><div class="wrap"><span class="tag">Pitanja</span><h2>Pre nego što nam pišete</h2><br>
-<details><summary>Da li moram znati šta tačno želim?</summary><p>Ne. Dovoljno je da opišete šta vas usporava u poslu. Rešenje predlažemo mi.</p></details>
-<details><summary>Radite li samo aplikacije?</summary><p>Izrada aplikacija je osnovna delatnost, a uz njega radimo hosting, podršku, dizajn, marketing, video i foto, konsalting i edukaciju.</p></details>
-<details><summary>Šta se dešava posle objave?</summary><p>Nudimo održavanje, hosting i IT podršku. Obim dogovaramo prema vašim potrebama.</p></details>
-<details><summary>Koliko košta projekat?</summary><p>Zavisi od obima. Pošaljite sažetak iz konfiguratora i dobićete ponudu.</p></details>
+<section id="pitanja"><div class="wrap"><span class="tag">Pitanja</span><h2>Pre nego što nam pišete</h2>
+<div class="chips left" id="fg" role="tablist"></div><div id="fl"></div>
+<div class="fmore"><b>Niste našli odgovor?</b><span>Napišite nam, odgovaramo na sve.</span><a class="btn p" href="#kontakt">Pošaljite pitanje</a></div>
 </div></section>
 
 <section id="kontakt"><div class="wrap"><span class="tag">Kontakt</span><h2>Povežimo prvi čvor</h2>
@@ -234,7 +232,7 @@ dialog{background:var(--panel);color:var(--fg);border:1px solid var(--a);border-
 <div class="fgrid">
 <div><svg class="nlogo" viewBox="234 215 758 210" role="img" aria-label="Nodus"><g class="lk na"><mask id="na2" maskUnits="userSpaceOnUse" x="200" y="190" width="280" height="260"><rect x="200" y="190" width="280" height="260" fill="#fff"/><rect x="340" y="257" width="62" height="47" fill="#000"/></mask><rect mask="url(#na2)" x="248.7" y="230.6" width="129.4" height="129.4" rx="39" fill="none" stroke="#0a2a66" stroke-width="22"/><rect mask="url(#na2)" x="248.7" y="230.6" width="129.4" height="129.4" rx="39" class="run" pathLength="100" fill="none" stroke="#7ea6ff" stroke-width="22"/></g><g class="lk nb"><mask id="nb2" maskUnits="userSpaceOnUse" x="200" y="190" width="280" height="260"><rect x="200" y="190" width="280" height="260" fill="#fff"/><rect x="274" y="336" width="62" height="47" fill="#000"/></mask><rect mask="url(#nb2)" x="298" y="280" width="129.4" height="129.4" rx="39" fill="none" stroke="#2f6bff" stroke-width="22"/><rect mask="url(#nb2)" x="298" y="280" width="129.4" height="129.4" rx="39" class="run" pathLength="100" fill="none" stroke="#bcd0ff" stroke-width="22"/></g><image id="wm2" x="510" y="215" width="482" height="210"/></svg><p>Izrada aplikacija i tehnička rešenja. Od ideje do podrške na jednom mestu.</p></div>
 <div><h4>Usluge</h4><ul><li><button type="button" data-ask="Izrada aplikacija">Izrada aplikacija</button></li><li><button type="button" data-ask="IT podrška za firme">IT podrška</button></li><li><button type="button" data-ask="Hosting i obrada podataka">Hosting</button></li><li><button type="button" data-ask="Dizajn logotipa i identiteta">Dizajn</button></li><li><button type="button" data-ask="Marketing i društvene mreže">Marketing</button></li><li><a href="#usluge">Sve usluge</a></li></ul></div>
-<div><h4>Stranica</h4><ul><li><a href="#resenja">Rešenja</a></li><li><a href="#proces">Proces</a></li><li><a href="#projekat">Konfigurator</a></li><li><a href="#kontakt">Kontakt</a></li><li><a href="https://autobih.ba" target="_blank" rel="noopener">autobih.ba</a></li></ul></div>
+<div><h4>Stranica</h4><ul><li><a href="#resenja">Rešenja</a></li><li><a href="#proces">Proces</a></li><li><a href="#pitanja">Česta pitanja</a></li><li><a href="#projekat">Konfigurator</a></li><li><a href="#kontakt">Kontakt</a></li><li><a href="https://autobih.ba" target="_blank" rel="noopener">autobih.ba</a></li></ul></div>
 <div><h4>Kontakt</h4><ul><li><small>E-mail</small><a href="mailto:info@nodus.com">info@nodus.com</a></li><li><small>Telefon</small><a href="tel:+38766735656">+387 66 735 656</a></li><li><small>Viber</small><a href="viber://chat?number=%2B38766735656">+387 66 735 656</a></li><li><small>Adresa</small>Vuka Karadžića 120</li></ul></div>
 </div>
 <div class="fbot"><span>© 2026 Nodus Sistemi. Sva prava zadržana.</span><a href="#vrh">Nazad na vrh ↑</a></div>
@@ -307,27 +305,34 @@ function scroll(){const h=document.documentElement;$('#prog').style.transform=`s
 const tl=$('#tl').getBoundingClientRect(),mark=innerHeight*.65;$('#line').style.height=Math.max(0,Math.min(tl.height-12,mark-tl.top))+'px';$$('#tl li').forEach(l=>l.classList.toggle('on',l.getBoundingClientRect().top<mark))}
 addEventListener('scroll',scroll,{passive:true});scroll();
 /* konfigurator */
-const soft=['Korisnički nalozi','Online plaćanje','Obaveštenja','Admin panel','PDF dokumenti','Mobilni prikaz','Statistika','Hosting i podrška'];
-const K={'Web aplikacija':soft,'Zakazivanje':soft,'Automatizacija':soft,'Web portal':soft,'Online prodavnica':soft,
-'Softver i igre':['Ideja i scenario','Dizajn ekrana','Programiranje','Testiranje','Izdavanje','Održavanje'],
-'Hosting i podaci':['Smeštaj sajta','Domen i e-mail','Rezervne kopije','Obrada podataka','Nadzor','Preseljenje sajta'],
-'IT podrška':['Pomoć korisnicima','Podrška za softver','Podrška na daljinu','Održavanje sistema'],
-'Oprema i sistemi':['Vođenje sistema','Nadzor rada','Podešavanje','Evidencija opreme'],
-'IT konsalting':['Analiza stanja','Izbor tehnologije','Plan uvođenja','Bezbednost','Obuka tima'],
-'Dizajn':['Logo i identitet','Dizajn sajta','Štampani materijal','Objave za mreže','Ambalaža'],
-'Marketing':['Plan kampanje','Društvene mreže','Online oglasi','Tekstovi','Oglasni prostor','Izveštaji'],
-'Video i foto':['Fotografisanje','Snimanje videa','Montaža','Kratki klipovi','Snimci proizvoda'],
-'Oglasni prostor':['Izbor pozicije','Izrada banera','Trajanje zakupa','Izveštaji'],
-'Istraživanje':['Anketa','Analiza kupaca','Pregled ponude','Izveštaj','Preporuke'],
-'Konsalting':['Analiza posla','Poslovni plan','Organizacija rada','Digitalizacija','Praćenje'],
-'Edukacija':['Rad na računaru','Obuka za softver','Obuka tima','Individualno','Materijali'],
-'Poslovna pomoć':['Unos podataka','Priprema papira','Administracija','Po potrebi'],
-'Po dogovoru':['Razgovor o ideji','Predlog rešenja','Ponuda','Podrška']};
-const kinds=Object.keys(K);let kind=kinds[0];const sel=new Set(['Korisnički nalozi','Obaveštenja','Admin panel','Mobilni prikaz']);
+const def=(c,e)=>{const a=[...c,...e];a.n=c.length;return a};
+const K={
+'Web aplikacija':def(['Prijava i korisnički nalozi','Uloge i dozvole pristupa','Početna tabla sa pregledom','Admin panel','Baza podataka','Pretraga i filteri','Obaveštenja e-mailom','Mobilni prikaz','Zaštita podataka','Hosting i podrška'],['Izvoz u PDF i Excel','Izveštaji i statistika','Uvoz podataka iz Excela','Evidencija izmena','Povezivanje sa drugim sistemima','Online plaćanje','Više jezika','Rezervne kopije','Uputstvo za korisnike']),
+'Zakazivanje':def(['Kalendar slobodnih termina','Izbor usluge','Potvrda e-mailom','Podsetnik pre termina','Otkazivanje i pomeranje','Evidencija klijenata','Radno vreme i praznici','Admin panel','Mobilni prikaz'],['SMS obaveštenja','Izbor radnika ili lokacije','Online plaćanje ili avans','Lista čekanja','Izveštaji i statistika','Ocene klijenata','Uvoz u Google ili Outlook kalendar','Više lokacija']),
+'Automatizacija':def(['Prikupljanje podataka iz forme','Automatski dokumenti u PDF-u','Slanje e-mailom','Podsetnici i rokovi','Zadaci za tim','Evidencija i istorija','Šabloni dokumenata','Admin panel'],['Odobravanje u više koraka','Uvoz iz Excela','Povezivanje sa drugim programima','Izveštaji','Obaveštenja u realnom vremenu','Rezervne kopije','Korisnički nalozi']),
+'Web portal':def(['Korisnički nalozi','Objavljivanje oglasa ili sadržaja','Kategorije','Pretraga i filteri','Slike i galerija','Poruke među korisnicima','Moderacija sadržaja','Admin panel','Vidljivost na Google-u','Mobilni prikaz'],['Paketi i naplata oglasa','Izdvojeni oglasi','Imenik firmi','Sačuvani i omiljeni oglasi','Obaveštenja o novim oglasima','Prijava neprimerenog sadržaja','Statistika pregleda','Deljenje na društvenim mrežama','Prikaz na mapi']),
+'Online prodavnica':def(['Katalog proizvoda','Korpa i naručivanje','Online plaćanje','Dostava i cene dostave','Korisnički nalozi','Zalihe','Potvrda porudžbine e-mailom','Pretraga i filteri','Admin panel','Mobilni prikaz'],['Popusti i promo kodovi','Ocene i recenzije','Lista želja','Računi u PDF-u','Povezivanje sa kurirskim službama','Izveštaji prodaje','Podsetnik za napuštenu korpu','Vidljivost na Google-u']),
+'Softver i igre':def(['Ideja i scenario','Dizajn ekrana','Programiranje','Testiranje','Izdavanje','Održavanje'],['Prototip','Grafika i zvuk','Prijava igrača ili korisnika','Rang liste','Ažuriranja','Više jezika','Statistika korišćenja','Podrška korisnicima','Priprema za prodavnice aplikacija']),
+'Hosting i podaci':def(['Smeštaj sajta','Domen','E-mail na vašem domenu','SSL sertifikat','Rezervne kopije','Nadzor dostupnosti','Zaštita od napada','Tehnička podrška'],['Obrada podataka','Preseljenje sajta','Ubrzavanje učitavanja','Prostor za fajlove','Obnova nakon kvara','Izveštaji o radu','Veći saobraćaj po potrebi']),
+'IT podrška':def(['Prijava problema','Podrška na daljinu','Podrška za softver','Održavanje sistema','Ažuriranja','Rezervne kopije','Zaštita naloga','Obuka korisnika'],['Evidencija zahteva','Mesečni izveštaj','Dogovoren odziv','Nadzor sistema']),
+'Oprema i sistemi':def(['Popis opreme','Vođenje sistema','Nadzor rada','Podešavanje','Ažuriranje sistema','Rezervne kopije','Nalozi zaposlenih','Izveštaj o stanju'],['Nabavka opreme','Garancije i rokovi','Mrežna podešavanja','Plan zamene opreme']),
+'IT konsalting':def(['Analiza stanja','Pregled postojećih alata','Izbor tehnologije','Procena troškova','Plan uvođenja','Bezbednost','Obuka tima'],['Procena rizika','Plan digitalizacije','Zaštita podataka','Izbor dobavljača','Praćenje uvođenja']),
+'Dizajn':def(['Logo','Boje i pismo','Vizit karte','Dizajn sajta','Štampani materijal','Objave za mreže','Pravila korišćenja brenda'],['Dizajn aplikacije','Ambalaža','Prezentacije','Baneri','Ikonice','Animacije']),
+'Marketing':def(['Analiza ciljne grupe','Plan kampanje','Društvene mreže','Online oglasi','Tekstovi','Vidljivost na Google-u','Kalendar objava','Izveštaji'],['E-mail poruke','Praćenje posetilaca','Promotivne akcije','Video sadržaj','Oglasni prostor']),
+'Video i foto':def(['Fotografisanje','Snimanje videa','Montaža','Kratki klipovi za mreže','Snimci proizvoda','Obrada fotografija','Predaja u više formata'],['Scenario','Muzika i titlovi','Promotivni spot','Predstavljanje firme','Fotografije tima','Arhiva materijala']),
+'Oglasni prostor':def(['Izbor pozicije','Izrada banera','Trajanje zakupa','Cene i paketi','Izveštaji'],['Ciljna grupa','Zamena materijala','Rezervacija termina','Pregled pozicija','Dogovor o prikazu']),
+'Istraživanje':def(['Anketa','Analiza kupaca','Analiza konkurencije','Pregled ponude','Izveštaj','Preporuke'],['Intervjui','Veličina tržišta','Analiza cena','Grafikoni','Sažetak za upravu','Naredni koraci']),
+'Konsalting':def(['Analiza posla','Analiza procesa','Poslovni plan','Organizacija rada','Digitalizacija','Praćenje'],['Ciljevi i pokazatelji','Procena troškova i prihoda','Plan rasta','Obuka rukovodilaca']),
+'Edukacija':def(['Rad na računaru','Obuka za softver','Obuka tima','Individualno','Materijali','Vežbe'],['Radionice uživo','Online obuka','Potvrda o završetku','Praćenje napretka','Bezbednost na internetu']),
+'Poslovna pomoć':def(['Unos podataka','Priprema papira','Administracija','Evidencije'],['Sređivanje dokumenata','Priprema tabela','Priprema izveštaja','Sređivanje arhive','Podsetnici o rokovima','Po potrebi']),
+'Po dogovoru':def(['Razgovor o ideji','Predlog rešenja','Ponuda','Podrška'],['Plan rada','Rokovi','Probni period'])};
+const DEV=['Web aplikacija','Zakazivanje','Automatizacija','Web portal','Online prodavnica','Softver i igre'];
+const core=k=>K[k].slice(0,K[k].n);
+const kinds=Object.keys(K);let kind=kinds[0];const sel=new Set(core(kinds[0]));
 function chips(el,list,on,click){$(el).innerHTML='';list.forEach(t=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=t;b.dataset.v=t;b.setAttribute('aria-pressed',on(t));b.onclick=()=>{click(t);$$(el+' .chip').forEach(x=>x.setAttribute('aria-pressed',on(x.dataset.v)));build()};$(el).append(b)})}
 const G={'Razvoj':['Web aplikacija','Zakazivanje','Automatizacija','Web portal','Online prodavnica','Softver i igre'],'IT i sistemi':['Hosting i podaci','IT podrška','Oprema i sistemi','IT konsalting'],'Kreativa':['Dizajn','Marketing','Video i foto','Oglasni prostor'],'Poslovanje':['Istraživanje','Konsalting','Edukacija','Poslovna pomoć','Po dogovoru']};
 let when='';const groupOf=k=>Object.keys(G).find(g=>G[g].includes(k));let tab=groupOf(kind);
-function pickKind(t){if(K[t]!==K[kind]){sel.clear();K[t].slice(0,4).forEach(f=>sel.add(f))}kind=t;feats()}
+function pickKind(t){if(K[t]!==K[kind]){sel.clear();core(t).forEach(f=>sel.add(f))}kind=t;feats()}
 function kindList(){chips('#grp',Object.keys(G),g=>g===tab,g=>{tab=g;kindList()});chips('#kind',G[tab],t=>t===kind,pickKind)}
 function feats(){tab=groupOf(kind);kindList();chips('#feat',[...new Set([...K[kind],...sel])],t=>sel.has(t),t=>sel.has(t)?sel.delete(t):sel.add(t))}
 function whenList(){chips('#when',['Što pre','Za 1 do 3 meseca','Nije hitno'],t=>t===when,t=>when=when===t?'':t)}
@@ -342,7 +347,7 @@ function summary(){$('#sum').value=`Upit za Nodus Sisteme\n\nProjekat: ${kind}\n
 function addOwn(){const v=$('#own').value.trim();if(!v)return $('#own').focus();sel.add(v);$('#own').value='';feats();build()}
 $('#add').onclick=addOwn;$('#own').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();addOwn()}};
 $('#send').onclick=()=>$('#kontakt').scrollIntoView({behavior:calm?'auto':'smooth'});
-$('#reset').onclick=()=>{kind=kinds[0];sel.clear();K[kind].slice(0,4).forEach(f=>sel.add(f));when='';$('#idea').value='';feats();whenList();build()};
+$('#reset').onclick=()=>{kind=kinds[0];sel.clear();core(kind).forEach(f=>sel.add(f));when='';$('#idea').value='';feats();whenList();build()};
 const go=id=>$(id).scrollIntoView({behavior:calm?'auto':'smooth'});
 const ideas=[
 ['Izrada aplikacija','Web aplikacija','programiranj aplikacij kod sistem rjesenj resenj',['Korisnički nalozi','Admin panel','Mobilni prikaz','Hosting i podrška']],
@@ -375,22 +380,51 @@ const list=[...new Set([...m,...pick])];
 list.forEach(i=>{const b=document.createElement('button');b.type='button';b.innerHTML=`<span>${i[0]}</span><small>${i[1]}</small>`;b.onclick=()=>{inp.value=i[0];sketch(i[0],i)};sug.append(b)});sug.hidden=false;sug.scrollTop=0}
 function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
 function sketch(t,idea){const i=idea||match(t)[0];sug.hidden=true;clearTimeout(timer);
-kind=i?i[1]:'Po dogovoru';sel.clear();(i&&i[3]||K[kind].slice(0,4)).forEach(f=>sel.add(f));$('#idea').value=t;feats();
+kind=i?i[1]:'Po dogovoru';sel.clear();core(kind).forEach(f=>sel.add(f));$('#idea').value=t;feats();
 $$('#kind .chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===kind));build();
 res.hidden=false;res.innerHTML='<span class="tag">Crtam vašu skicu</span><div class="load"><i></i></div>';res.scrollIntoView({behavior:calm?'auto':'smooth',block:'nearest'});
-timer=setTimeout(()=>{res.innerHTML='';const mods=el('div','','mods');[...sel].forEach((f,n)=>{const s=el('span',f);s.style.animationDelay=n*.15+'s';mods.append(s)});
-const ol=el('ol');(K[kind]===soft||kind==='Softver i igre'?['Razgovor o detaljima','Prototip ekrana','Razvoj i testiranje','Pokretanje i podrška']:['Razgovor o potrebama','Predlog i ponuda','Izvođenje','Predaja i podrška']).forEach(s=>ol.append(el('li',s)));
+timer=setTimeout(()=>{res.innerHTML='';const mods=el('div','','mods');[...sel].forEach((f,n)=>{const s=el('span',f);s.style.animationDelay=Math.min(n*.07,1)+'s';mods.append(s)});
+const extra=el('div','','mods more-m');const rest=K[kind].filter(f=>!sel.has(f));
+function addMod(f,b){sel.add(f);const s=el('span',f);mods.append(s);b.remove();feats();build();if(!extra.children.length)recl.hidden=true}
+rest.forEach(f=>{const b=el('button',f,'xtra');b.type='button';b.setAttribute('aria-label','Dodaj: '+f);b.onclick=()=>addMod(f,b);extra.append(b)});
+const recl=el('b','Preporučujemo da razmislite i o ovome (kliknite da dodate)');if(!rest.length)recl.hidden=true;
+const ol=el('ol');(DEV.includes(kind)?['Razgovor o detaljima','Prototip ekrana','Razvoj i testiranje','Pokretanje i podrška']:['Razgovor o potrebama','Predlog i ponuda','Izvođenje','Predaja i podrška']).forEach(s=>ol.append(el('li',s)));
 const acts=el('div','','acts');[['Pripremi upit','btn p','#kontakt'],['Doradi skicu','btn','#projekat']].forEach(a=>{const b=el('button',a[0],a[1]);b.type='button';b.onclick=()=>go(a[2]);acts.append(b)});
 const x=el('button','Zatvori','btn');x.type='button';x.onclick=()=>{res.hidden=true;inp.value='';inp.focus()};acts.append(x);
-res.append(el('span','Prva skica: '+kind,'tag'),el('h3',t),el('b','Predloženi delovi'),mods,el('b','Koraci'),ol,acts);res.scrollIntoView({behavior:calm?'auto':'smooth',block:'nearest'})},calm?0:1250)}
+res.append(el('span','Prva skica: '+kind,'tag'),el('h3',t),el('b','Osnovni delovi ('+K[kind].n+')'),mods,recl,extra,el('b','Koraci'),ol,acts);res.scrollIntoView({behavior:calm?'auto':'smooth',block:'nearest'})},calm?0:1250)}
 function submit(){const t=inp.value.trim();if(t)sketch(t);else{inp.focus();suggest()}}
 $('#go').onclick=submit;inp.oninput=()=>{res.hidden=true;clearTimeout(timer);suggest()};inp.onfocus=()=>{if(res.hidden)suggest()};
 inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();submit()}if(e.key==='Escape')sug.hidden=true;if(e.key==='ArrowDown'){e.preventDefault();sug.querySelector('button')?.focus()}};
 $$('[data-ask]').forEach(b=>b.onclick=()=>{inp.value=b.dataset.ask;sketch(b.dataset.ask)});
 $('#copy').onclick=()=>{const fail=()=>{$('#sum').select();$('#cmsg').textContent='Tekst je označen, kopirajte ga.'};navigator.clipboard?navigator.clipboard.writeText($('#sum').value).then(()=>$('#cmsg').textContent='Upit je kopiran.',fail):fail()};
 $('#wm2').setAttribute('href',$('#wm').getAttribute('href'));
+/* pitanja */
+const FAQ={'Početak':[
+['Da li moram znati šta tačno želim?','Ne. Dovoljno je da opišete šta vas usporava u poslu ili šta želite da ponudite klijentima. Rešenje predlažemo mi, a vi birate šta vam odgovara.'],
+['Kako izgleda prvi razgovor?','Opišete nam problem svojim rečima. Mi postavljamo pitanja o poslu i korisnicima, a zatim dobijate predlog rešenja sa koracima i ponudu, pre nego što bilo šta počne.'],
+['Radite li samo aplikacije?','Izrada aplikacija je naša osnovna delatnost. Uz nju radimo web portale, online prodavnice, hosting, IT podršku, dizajn, marketing, video i foto, konsalting i edukaciju. Sve usluge su u sekciji iznad.'],
+['Radite li sa klijentima van mog grada?','Da. Radimo online sa klijentima iz cele Bosne i Hercegovine i regiona. Sastanci idu na daljinu, a uživo po dogovoru.']],
+'Izrada':[
+['Mogu li da vidim projekat pre nego što bude gotov?','Da. Prvo dobijate prototip ekrana, pa isporuku u delovima, da možete da pratite napredak i ranije kažete šta treba promeniti.'],
+['Mogu li da dodam nove stvari tokom izrade?','Možete. Pre izmene dogovaramo kako utiče na rok i cenu, da ništa ne bude iznenađenje.'],
+['Hoće li sajt ili aplikacija raditi i na telefonu?','Sajtove i web aplikacije pravimo tako da se prilagode telefonu, tabletu i računaru.'],
+['Možete li povezati novo rešenje sa onim što već koristim?','Često da. Pošaljite nam opis programa koje koristite, pa proverimo šta je moguće povezati.'],
+['Imate li primere svog rada?','Da. Naša platforma je autobih.ba, auto oglasnik za Bosnu i Hercegovinu. Na ovoj stranici možete isprobati i demo primere.']],
+'Cena i vlasništvo':[
+['Koliko košta projekat?','Zavisi od obima i zahteva. Pošaljite sažetak iz konfiguratora, pa dobijate ponudu sa svim stavkama.'],
+['Kako se plaća?','Način plaćanja dogovaramo za svaki projekat i upisujemo ga u ponudu pre početka rada.'],
+['Čiji je izvorni kod nakon isporuke?','Vaš. Nakon isporuke izvorni kod pripada vama, kao klijentu.']],
+'Posle objave':[
+['Šta se dešava posle objave?','Projekat ne ostavljamo samog. Možemo da ga hostujemo, održavamo i pružamo podršku, prema onome što vam treba.'],
+['Nudite li održavanje?','Da. Birate mesečni paket održavanja ili podršku po pozivu, kad vam zatreba. Možete i da kombinujete.'],
+['Možete li da hostujete moj sajt ili aplikaciju?','Da. Hosting i obrada podataka su deo naše ponude, uključujući e-mail na vašem domenu i rezervne kopije.'],
+['Šta ako nešto prestane da radi?','Javite nam putem e-maila, telefona ili Vibera. Rok odziva dogovaramo u okviru izabranog paketa podrške.']]};
+let fgrp='Početak';
+function faq(){$('#fg').innerHTML='';Object.keys(FAQ).forEach(g=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=g;b.setAttribute('aria-pressed',g===fgrp);b.onclick=()=>{fgrp=g;faq()};$('#fg').append(b)});
+$('#fl').innerHTML='';FAQ[fgrp].forEach((q,n)=>{const d=document.createElement('details');if(!n)d.open=true;const s=document.createElement('summary');s.textContent=q[0];const p=document.createElement('p');p.textContent=q[1];d.append(s,p);$('#fl').append(d)})}
+faq();
 /* brzi meni */
-const menu=[['Rešenja i demo','#resenja'],['Usluge','#usluge'],['Proces','#proces'],['Konfigurator','#projekat'],['Kontakt','#kontakt'],['Na vrh','#vrh']],pal=$('#pal');
+const menu=[['Rešenja i demo','#resenja'],['Usluge','#usluge'],['Proces','#proces'],['Konfigurator','#projekat'],['Česta pitanja','#pitanja'],['Kontakt','#kontakt'],['Na vrh','#vrh']],pal=$('#pal');
 function list(){$('#cmds').innerHTML='';menu.filter(m=>plain(m[0]).includes(plain($('#pq').value))).forEach(m=>{const b=document.createElement('button');b.textContent=m[0];b.onclick=()=>{pal.close();go(m[1])};$('#cmds').append(b)})}
 function open(){$('#pq').value='';list();pal.open||pal.showModal()}$('#kbtn').onclick=open;$('#pq').oninput=list;
 $('#pq').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();const b=$('#cmds button');b&&b.click()}};
