@@ -114,7 +114,7 @@ dialog{background:var(--panel);color:var(--fg);border:1px solid var(--a);border-
 @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.9)}}
 .load{height:8px;background:var(--panel2);border-radius:9px;overflow:hidden;margin-top:12px}.load i{display:block;height:100%;background:var(--a);animation:fill 1.2s ease-in-out forwards}@keyframes fill{from{width:0}to{width:100%}}
 #res ol{margin:6px 0 18px;padding-left:20px;color:var(--mut)}.acts{display:flex;flex-wrap:wrap;gap:8px}
-@media(max-width:600px){section{padding-block:52px}.hero{padding-block:48px 40px}.lead{font-size:1rem}.hero .tag{margin-bottom:24px}.hero h1{font-size:min(calc((100vw - 40px) / 9.3),3rem);line-height:1.08}.hero #rot{white-space:nowrap;min-height:1.08em}.hero .lead{font-size:1.14rem;line-height:1.55;margin:24px auto 32px}.ask input{font-size:1rem;padding:14px 12px}.ask button{font-size:1.08rem;padding-block:16px}.hero .chips{gap:10px}.hero .chips>*{font-size:1rem;padding:10px 16px}}
+@media(max-width:600px){section{padding-block:52px}.hero{padding-block:48px 40px}.lead{font-size:1rem}.hero .tag{margin-bottom:24px}.hero h1{font-size:min(calc((100vw - 24px) / 8.1),3.4rem);line-height:1.08;letter-spacing:-.03em;margin-inline:-6px}.hero #rot{white-space:nowrap;min-height:1.08em}.hero .lead{font-size:1.14rem;line-height:1.55;margin:24px auto 32px}.ask input{font-size:1rem;padding:14px 12px}.ask button{font-size:1.08rem;padding-block:16px}.hero .chips{gap:10px}.hero .chips>*{font-size:1rem;padding:10px 16px}}
 @media(max-width:600px) and (hover:none) and (pointer:coarse){.cards{grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.card{padding:14px}.card p{display:none}.card small{margin-bottom:8px}.card h3{font-size:1rem}
 .card.core{grid-column:1/-1}.card.core p{display:block}.card.core h3{font-size:1.4rem}}
 @media(max-width:600px){.tl{gap:24px}.stp{padding:16px}.cfg .stp .chips{margin-top:10px}.body{padding:16px}
@@ -239,7 +239,7 @@ hero.onpointermove=e=>M=pos(e);hero.onpointerleave=()=>M={x:-999,y:-999};
 hero.onpointerdown=e=>{if(e.target.closest('.ask,button,#sug,#res'))return;const p=pos(e);N.push(node(p.x,p.y));if(N.length>140)N.shift();P.push({...p,r:0})};
 let lw=0,lh=0;new ResizeObserver(()=>{const w=cv.clientWidth,h=cv.clientHeight;if(w!==lw){lw=w;lh=h;size()}else if(h!==lh){lh=h;const d=Math.min(devicePixelRatio||1,2);H=h;cv.height=h*d;cx.setTransform(d,0,0,d,0,0);if(calm)draw()}}).observe(cv);lw=cv.clientWidth;lh=cv.clientHeight;size();
 /* rotirajući naslov */
-const words=['rade umesto vas','štede vaše vreme','ne prave redove','rastu sa vama'];let wi=0,ci=words[0].length,dir=-1;
+const words=['rade umesto vas','štede vreme','ne prave redove','rastu sa vama'];let wi=0,ci=words[0].length,dir=-1;
 function type(){ci+=dir;$('#rot').textContent=words[wi].slice(0,ci)||' ';let t=dir>0?65:30;if(dir>0&&ci>=words[wi].length){dir=-1;t=2200}else if(ci<=0){dir=1;wi=(wi+1)%words.length}setTimeout(type,t)}
 if(!calm)setTimeout(type,2400);
 /* demo tabovi */
