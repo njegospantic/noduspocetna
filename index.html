@@ -1,10 +1,6 @@
-<!doctype html>
-<html lang="sr-Latn">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<style>[hidden]{display:none!important}body{margin:0}</style>
+<!doctype html><html lang="sr-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>[hidden]{display:none!important}body{margin:0}</style>
 <title>Nodus Sistemi</title>
+
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
 /* Layout: čvor (nodus) kao motiv - mreža u heroju, potom demo, usluge, proces, konfigurator */
@@ -34,8 +30,8 @@ nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;color:var(
 #net{position:absolute;inset:0;width:100%;height:100%}
 .hero .wrap{position:relative;pointer-events:none}.hero a,.hero .ask,.hero button,#sug,#res{pointer-events:auto}
 .hero h1{font-size:clamp(2.5rem,8vw,5.6rem);font-weight:800}
-#rot{display:block;min-height:2.2em;background:linear-gradient(90deg,var(--b),var(--a) 55%,var(--hot));-webkit-background-clip:text;background-clip:text;color:transparent}
-@media(min-width:900px){#rot{min-height:1.1em}}
+#rot{display:block;min-height:1.1em;font-size:calc((100vw - 32px)/9.8);background:linear-gradient(90deg,var(--b),var(--a) 55%,var(--hot));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(min-width:900px){#rot{font-size:1em}}
 #rot::after{content:"_";color:var(--b);animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
 .hero .lead{margin:18px auto 30px}
 .ask{display:flex;gap:8px;max-width:620px;margin:auto;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px;box-shadow:0 20px 80px rgba(47,107,255,.18)}
@@ -128,33 +124,33 @@ footer{padding-block:36px 20px}.fcta{padding-bottom:24px}.fgrid{padding-block:24
 <body>
 <header><div class="wrap">
 <a class="logo" href="#vrh"><svg class="nlogo" viewBox="234 215 758 210" role="img" aria-label="Nodus"><g class="lk na"><mask id="na1" maskUnits="userSpaceOnUse" x="200" y="190" width="280" height="260"><rect x="200" y="190" width="280" height="260" fill="#fff"/><rect x="340" y="257" width="62" height="47" fill="#000"/></mask><rect mask="url(#na1)" x="248.7" y="230.6" width="129.4" height="129.4" rx="39" fill="none" stroke="#0a2a66" stroke-width="22"/><rect mask="url(#na1)" x="248.7" y="230.6" width="129.4" height="129.4" rx="39" class="run" pathLength="100" fill="none" stroke="#7ea6ff" stroke-width="22"/></g><g class="lk nb"><mask id="nb1" maskUnits="userSpaceOnUse" x="200" y="190" width="280" height="260"><rect x="200" y="190" width="280" height="260" fill="#fff"/><rect x="274" y="336" width="62" height="47" fill="#000"/></mask><rect mask="url(#nb1)" x="298" y="280" width="129.4" height="129.4" rx="39" fill="none" stroke="#2f6bff" stroke-width="22"/><rect mask="url(#nb1)" x="298" y="280" width="129.4" height="129.4" rx="39" class="run" pathLength="100" fill="none" stroke="#bcd0ff" stroke-width="22"/></g><image id="wm" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAeIAAADSCAYAAACW5MO6AAAdLElEQVR42u3dedxmY/3A8Y+xZhvM2BojMQxjmUoUIiK0/CKFfkQSo0ShLI1sJVuplD1j/VkiScsvW7aJSBlj/CRamEIYNGPJMszvj+/x8swwM/f9POe6z3XO+bxfr+f1qNc85z7nOvd9f891Xd/re82z8KgxSJKkagyyCSRJMhBLkmQgliRJBmJJkgzEkiTJQCxJkoFYkiQZiCVJMhBLkiQDsSRJBmJJkmQgliTJQCxJkgzEkiQZiCVJkoFYkiQDsSRJMhBLkmQgliRJBmJJkgzEkiTJQCxJkoFYkiQDsSRJMhBLkmQgliRJBmJJkgzEkiTJQCxJkoFYkiQZiCVJMhBLkiQDsSRJBmJJkmQgliTJQCxJkgzEkiQZiCVJkoFYkiQDsSRJMhBLkpST+Qbwt8OBjyQ8t1uASQ1r71HAJiUf81HgSt/KysiSwI4lH/MiYJpNKwPxzNYETkt4bvcDIxvW3hsnaLPfGoiVmWEJ3ufXGYiFQ9M9txrwDW+RJMlAXJ2DgTW8TZIkA3E1FgDO8DZJkgzEVDqv+jlvlSTJQFydbwPLeLskSQZiKlsO8T1vlyTJQFydnYAPesskSQbi6pzmLZMkGYirswpwjLdNkmQgrs5XgbW8dZIkA3E15gfO9NZJkgzE1dkA+Ly3T5JkIK7OccBy3kJJkoG4GoOBk7yFkiQDcXV2AD7sbZQkGYirc4q3UZJkIK7OSkQtakmSDMQV2Q8Y7e2UJBmIqzEfri2WJBmIK7U+sK+3VJJkIK7Ot4Bh3lZJkoG4GosBP/S2SpIMxNX5OPAxb60kyUBcnZOBRb29kiQDcecmlnis4cDR3l5JkoG4c78Dxpd4vH2Adb3FkiQyX3+bi8WBQ4GbSzrevMTaYoNx3pYEhhCbeCze5/diwIvAVGDaLL8fttk6smrRvn1/XgAeA/5V/LYtVWfDgBWL74uFi59FgAWL74opwJN9fk81EDPXjOfxwNXAViUd813A/sD3fL9mYRRRAW00sA7wDmD5fhzneeAeYjpjInB38Xtai9t2TeC9wHrFz9rA/B383YziC+oxYlTqYuD6hrXNEOCDJR/zksweZrcq+ZhXAf/O6BpXADYENgJGAm8H3lYE3G68DDxVBOYngN8D1wLXGYhf7xEDHFbym+qbwOXAZONgJbYCPklksw8p6ZgLEwVc1u/z/71CjKZcBlxR9PiabkVgZ2AXYI1+HmMeYGjxsyawR9F2lxbB5ncNGRm4uORj3pjRe2yVBNf3TuCuiq/rk8C2wMbFe70M8wPLFj8AmwIHESNF44ugfG2vr31QZj1igDuAn5V43EWILGr1zhbA2UVP66riy31I4tecF9gMOJUYbr2JyBNYooHtuw1wA/AgcMwAgvDsLAd8CbgVeADY2re0emRr4DxidOuy4kFzxR687kLFqMkJwATg8eI8RrU1EAMcDrxa4rH/C/iE7/HkPsTrQz2fBZaiuiTETYjiLg8CRxBzz3X3PuCW4kF106I3m9oI4NfA/xS9ZimFXYE/Fe+1XWeJB1VYujiPScD5wMptCcSL9/nvScCPSz7+D2Z5DZX7FHsb8L/E/GROBgNHFgH58JoG5NWAnxNDZxtWdA47F1+UO/t2V4n2AP5W9D5XJ8+VRbsA9wGnkaiEcq49YopezPQSj/9WYhhPlLoX9A3FU+x7Mj/XJYCjgL8XH6w69RTuJEZ1qja06Bmf4ltfA7QGMbrzIyLxKnfzA58H/gKcWHanLqdAvPAs//uBYkigTF+oQcCoU4CYSAyRUrPlUucTIy5LZn6u5xQ9hUUyO6+9iy9QqT++TszDbljDc18IOIAYnRrW1BKXsybWHEWsJS3zet23eGCWIjJqz6v5UP8OxBTIFhme2wjgXmA38h5SPM+Pg7qwKPBLYiXLgjW/lnWI6bi1mhiIZ60PPRk4PUEDHuRnol/WJtbsbk9zigFcQ0yD5BSEb6T8TGgSjYqM82OhDj9r44GPNOiaVgB+C3ygaYF4sdnsMfxsya9zBPWYl8jJe4glQU3b73keIpnr+xmcy8rEnHud2nh34DN+PMSc17vfRhTwaZrBxBLNTzc9ED9B+ZWxFsaEk25sRlSeWbLB1/jlint3KxVBeIUatt0p5JnxqjwC1a9q+r6mi0SuC4jprsYGYoDvEMUhKHnN66f8nMzVR4llSW3YVnJ3Yv6bCqZkrupR4YIUFqH85YZqhsspaR61Bk4nVuc0NhBPA45L8Hrfp5mVl8qyHvATIlOwLbYHzujxa55K1M+l5skrh/qRUR/HAJvTrg1szmpistasveKyd4pZFjjezwuzqyxzOfXPbuyPMURWcC98hnqta56TQ+jfJh5qnrWAr9LO6oJjmtojps/6s7LtSezooZldCgxv8fWfzMybSqSwOs3KVVjUojkqnEFnu3+V7WWiaM/NREbzJGL1zYs9PIcT6TIZuE49YoBzieUzlJw1e4afmze8kTZteRssWIwILJPwNXIs1lFGD/86P0Kttj29KdbxbPHAvBNRh304sACx+uD9xK5N6xDbJS5EbIu7Z/G5fjlxHDuHmm6DSIcJQQcSexZT8l6uhxJLpbBuNAf08PWeJHb5uYWotvMksV/ov4G3EAVEliLW127E6/uR0qN1guNIU17yv3vQ434zjxTtPalPWz9DjEYtSZSxXKf4Il2+nw+2y/oxarW9Ex//IWJDl7OAqV383YTi5yxi6m334ns/xQYT7wfeDfyhqYH4muJnS8ovu/ZjopZom53Ug9eYQezQ9ANiacPsPF0EDoihprN5fX/ZLxKVpwb3IGv8w0TmOCUnsvTKP4hRnwuJzS/oYl3zrsR8+TAkOqohvWmiY/8VOLjo0Q7UE0R+0IVEtnOKQiO7dRqIB9UwEENUxnqV8muIntbyD9GBxE4/Kf0eGA1sNZcgPCcPAPsVPdYTgFcSn/P3E7TzSj3q/e5ILIv6VpdBGGJXnCOLdt4VeMw4I+Ze+jSFq4lVHJeXfNx/Fg/bF5Bm1IsmB+KJxHwxCTa0/3RLP0DLA4eRNoniUKJC1yTKmyM6mBiuvi/hua9avE4ZhgBje3A/xxGbmpe1LvqCordztrFGzLn4T4ogvDUxQkbCcq1XUn5d/u2bHIgBvkbMI5btuxVuaF+l40i3GfcMYpgm1XDs7USyxn2Jd4x5K+UsjVqiB7vb7EF382edeBr4HHC08Uaz+f5ep+RjTiaSsXphW+B6yh+erl0gXriLf/s4aYr1L02sWW6TEaRdy3oAcBHpk762JOZDU33JHEi+Q3f0WW+fOunwsBZ+RkRH9ejnLfmYxxIJhb2yDTEXXZat6CDpsc6BGCLZZ1KC8/gskfXWFl8ksl1TOJ7ebajwj+KN/2Si4+/GwJYbbUEkQKVyVkkPC3Q4z/1DY4+YubpamZ4hzdwtc5nuGsiD7HRi6vQcYB9ipO7RugXit/Tjb/Yl3YL0Nlgk4b635xHVlnrpT0SW83Ok2S/70wMcliZhAZY9e9zWX8L9vcVM+Q9lujfR53huziGKgtBB3stry6H2LkYE5id2mdqdKNZzGw0fmn7NTcAlCc5lJJEx2nQ7J5qzvKPCje1/T4xqpBo9oJ9THtskfPjYsaK23ou0c/Oqj7Jzax6s8FqOneV/vwT8sXjw3IvI4F6A14uEnFZ87/TLfA0IxBA1TT9K+TsEHQJcDPy5wR+efRId9/CKr+sy4M7ig1KmtYFNiHXNdFltaIFE11r1A+PXic1BZCCm5HydqvyIWCVwbxGAJ6R8sdx6xP39onqYNJmcC9LsIer1i8BSttuIbf2qdhT5rJX8QKJzuZtqtm5klq3u/oDaruxErXUrvp4DiGHnCalfKLdAPN8Ak4LuJ02pss/S3J1C6hQAu/Xzoldctq368TebJrrGIzJp67Go7Z4o+XiDSV9gKAtNCsQAXybdkpClG3j/tyLNmt6rMrrGFA8Fy9DdkPdoyk9kgRgy+1km7XwtcIOxyEBcsu0MxL030G2zrqL86igQcx8n0rxNrNdv4Hxlr3rFW1P9sPThmbX1EchAXK5vAO81ENfvfPYDnk9wbrsAmzfo3m9B+XM6D2bWG37NKRWPJqQo+zeF8jeiGKjxpFvDrfz9K1Hn7FLSjCgZiJn9FmplBINUvbLTM7i+so65dYJzyXVoMsV5bUjnJUHXS/D6N7aorVUPv0t03OHFA/4IA3G9fBu4izSlII8eYM3lXGzQouDwd6JmLSXnM6zXYWnM5RJc0/WZtvVvjEet9TDwf4mO/W4ie/mgBMtUDcQJjaH8rRIp3gij+vm3r5JXfem2BOJUPbXVO/g3q7Qs4BmI2+1q0m4qcTwx6nk0sc7XQJy5O4CTSTNncWbNA/FqJSTG8SZ7107O+P1wY0WBeESinsf9mbbzA6TbeEPtDsT0KaV5KFFsYyKxq9uWDKwOvIGYtBV//pnguBv1s27wK5m0y+q0qzec6vxGVhSIr8+8re0Vt9c1RMlVerjRxNeKB4CniTKTJwOfqVOPuemB+BnSlXA8Dhha0x7xSNqXpPMg5deuXd0pgDd1i/Go1Y6ocPnrekQ9+HOLHvPU4sHwWODjwDADcTWuBK4gzTrcE+wR03enlNzdQ/nZnHMbDnt7oocKWraMRfVxGTFknIPFiXX8hwA/JUZIHy5iwlhiGedgA3Fv7Fv0jkmwP+2GXfz7FzNpj5USHLMO60enUP7SsRU7+CJoW1u7lliHkNcqkb7eCmxL7Dt8LTGkfR+R+7MD3Y90GojpPLllbKI1vKd18e9fyqQ9FiP/IFeXALFYB/s9t62tDcS6ijQb8ZDoe3wksZ3hj4HHieWv3yFNGeDWBmKICfzbSZMs8MWa9YjLXof3ItVs4J1DgFi0gkD8cMtGHlRPh5NPLfRuA/No4CvFA8W/iGnIkRiIKWtt8XTSbCywZI16xIu2tAfUhEBchweep8hrzbyqswswqebXsCxwIDF8/VtiStJAzMD2bv0uada1HVmjHvFiLQ3EUxowNF2Xtn7aGCTgWWIr2Wsbcj0bAecUQXkbA3H/HUyUPCzb3sw9G/kFe8St6xG/paXDvs4Tq+9D2ZbASQ26ppHEsPtNlFBLflBL3xhfIM1eyt/t4OmQBuz7XNcv3adq8FBDTd5DTTlP9c5+wB6kWcFSlU2I3KMjDcT0qwzbxQmO+yHmvPfsMw1tz4VbfJ7Te3wNS9SkrZdAeqNxRIndcTQnj2AeoojJlfRzueIg2v10lmIe6/ga9BL+U/Lxhtbkng9JVL2tl209pMVtLRqzb/EewLrE0G5TfIwosTnCQNy5x4lMOBJs17VD5j3iZ1saiIdW0JbPtbStByPN2V3ApsTw7gXkk0PDAOeOr+72QXQQDpPcnOC4c1rI/jx51OC2l9abtiw7EC9I/rvMLGuMURfGA7sCyxNVEO+u+fWsTJTTNBB3YS/KX9+7KrNPCHu2gYF4cQzEvVz3O9RhaTXQv4nCS6OJFSj7EvOu06hnEtc4A3Hn7iN25ijbYRkH4hTnsBwOTfcqEA9pYTurXf5cBOVtiWmODYlKXddQnzXquxObShiIO3RkcePLtDywf6bzxE+2tBc0pIK2nGqPWBqw3wHfJGo/L0XMxe4KnAL8AXg50/M+xkBM10PUMxIUD8mxR/znBMdcsQb3eMUE5Sb/MZd/k6J4zKqZt/MKfp301JItvOb7iQSvfYiCGgsUveb9gUsSfe76Yz1gOwNx524iSpdRctLKVzIMxH8izZxIzhYF3lXBA81fE1zLZpm39ftb8H2xIHlt66foNX8f+G8iYWoZ4L+I5NnrqC4r+3ADcXcOBJ4o+ZgHMXOW67OZzIu3LTi8j/IrinXSjn9JcC2bZt7Wm7Xgu2KpjM5lmF/db+oJ4JdEvs4HiSmd7YDz6G01wNHA2wzEdFUCcf+Sj7kMM2+T2NRAvC5p9jnOOTjcV1GPeAjwjkzbed3MghQtGA62R0zHU0lXELsnDSVGbn7Ro9fe2kDcnQuJzLwy9R2enpZJEfbHKb9+9fsyvq+bNigQ59zr3DzDc5re8B6xgbh/biaqYX2ENCNXzFL+2EBM95tC/KfkXvHnE248QD+3hGzLkOliRU+tijZ8JsFDD8y5prmBmOR5GTklJ9YhUTJn/0skQH6rqo6AgfjN/Q04KlGvOJediq6hPb20jYF5Sz7mZDrPPr+d9iTHva8lgXjDTK5tOOUnIbbV1yk/YZc+JV8XMRDTr80byuw1jgC2z6hHfBVp5gdXyfBe7lhx+92Y4PUXBz5FfkXvF850brCpDxw7Ebv/iNKKcExIdOxlDMT0e23xqyVnUOfSI54EPFzyMQcBh2Z2D0cAO1cciG9IdG1HZNbWR5HvxvQkWJqYw3ruT/s1XbrdEh13aQNx/9wGnEa5OzONJq99mcu2C7GGj4yGm+ZNkPzzmy7+/QSijm7ZVk/0kNEfO5BvJjekqWi3S8XXNBpYqwHfs8OJ0ZSDySd/5ml7xHkZCzxCuUMfNHh4er6MesUjEvUYbqX77PebqahYQI98g/wrMZEgqbNKn6vh9+maxcPjd4giG1OIfIsrgePIZ8j/jgTHfNlA3H/TiF1AyrJaRtf260TLqXYF3t7Q3jBECb1uXZ/oGlcr2puKh/JGtjAQDwXGUF1S3N4Zt/ciwAbFw8qZwO+JlSj3AP9DJK9uzhvrku+Uyfn/gR7WpTcQd+anwM8beF3PAucm6hWPbWhveCpR47Y/wXs6zewVH0E9ahOTaJe1Xq8pHlwEs3kzadtlgC2JoeWLifX104iRo1OBPYmaywvR2RRHDvttL2AgztM+mVTFKtvJlL/ZBcQQ/HZUV1f6okRfVOf2833wGPCrRNe7CvCzitr6HGAl6rGtHok2uDi7x9dyKnMpmdhjk4l8k+OITP6RA4gtQyi/umF/pBjRm2IgHrh/EEOdTfMAaeaKBxXB8P0VjWCsl+C4M4ht1/prXMJr3ibR6Mac/JB0GaYk2BAgZdt/qUfX8XnyGb4l0Tr5g5hDhjH1LEzzIHNIGDQQd+ck0swd5NArJtEONVcC6/TwWn5MFHgnUXLbAwP4+18Ajya89s8A3+1ROx9HjBLVxYOkLWP4PWC/xNdwCuWu4ijLDQkq4VV5nWOAJUo+5m+trFX+TXqF5pV4u4d081lX0Zvhy1OJOaZUvl3CMc5L3Ab7kz5r/VDyWWpCxdXk+n6Xfo/Yho8EJSxvJ9/krBTr5D9BNXkmKwLHJDjueANxuSYk+rBVbd+Ex16emEMambhHknI5yeUlfeH8AHg+8b08uug9LZrg2CcWx6+ja3vwGl8mRs22KKlnOAa4E1ifvPdy/2eC434T+Cy9rUl/OW/M5C7DjQZikmSJPtSwa7oRuDTh8VcD7kqQiPEuYCJphwX/AxxQ0rEepTfDx3sT1dM+VNLxtiSGdg+o8Xv8Onqz+9m6RdC/lihU0e0D0QZEPsEjwBkdBoaqK/aNSzTKcDZwbA/Of2WigNO7E/WG7zcQk6R27d4NvK6vJKrL+5qFiiB0JwOvSvRuYpj3dtLPQR9LZIZS4hD3lB7cz5V4fdphr37sF70IsfRkQjGisQr1X653fg9fbwsiR+IpYh35EUV7bgtsRCQUblf0or9TPAjfRyz72b3LAH4+1QfiVxMd+xCiwMYOidaCH1ocfxQV5eDMs/CoMQPZ6PjXJZ/wix2uNcvFJaTZUKAbt1BuNZqxpN0OjFmW9FxKJDLcwtxrX29WfIF9FHhPj87x74lKdn6Z3k9xTC9GJW4pfk8pgsS0IkgvVfS+3kHsLvQuYP5MPmurlpRstQZwb8MeoG8lKpuVufrhncV7pBuXAZ9MfK0PEUmzZzGwsqVrF5/BnRPHnEeAYQbitJYD/kT5GXZVBmKIIZr3VHAtTxBDbE8RtZnfUgSHpYh55vkqCFxbEHNgKfylAb3MugViiDrhH2hQ22xcfG9eW3EgXrn4PlygB9c8FbiweL3JfX6emk0t6+HEmu/hwEd6uGXrF4DT6aACkvrvX0T26BkNu65PAH8kdpjppaWpfv1gXwcmDMIQlb/GN+xzeCsxDH4hvV22Rpd1sZsSiH9OjChtlsk+7icVnxt6UF1s79lMP0wufg8rHuAHVdhJOp0OJ8M1MGfObY1YDT1MzMdMb/F9vZD0Q8e3UY/ykJ16lVhbfA+R4EbGWb6XNKC9XwG+1ue/c3B0gu1V6bKq3igiy3xYhTHuJSIfAAMxPd23+KWGXdPN1DtDdiDu6uE+r8eQbr/iXjuDdJuqk2C047mat/dpvD7f/UpGm+TswBx2GmqJQ4lhcwNxD90LnNDA6/oh6apu5eohIqu1l3ahN1nUJB5FqVMJ2H/WfDRiAjOv/X+VvKYnvtrieHA6kQWPgbj3DmNg5Q/JuNDH8S25h38mEt8eqiCIbU0koNTRdKLY/1M1O+8TiQIO1HBr1h3eZJg6Jz8gpu3a5pf0o7CQgZjSC7I30SFUv60hPRiO3jhRhaBO/LEIxs/UsO3GUt88id2A/6vZOe/BGzPIX8l0yu6wFn3//6Z4IMVAXK3rSV9LuCrHEok4Mxp4bbcSWadPVHwetxFLK56vUdtdSTk1uKmwyMe2xAqIOjiKWK9LDQIxRPLWzjQvh2ZWZxFLHZ8zEJNNdaopDb22U4iSiY825HpmEPPgGxHrlnMwvmjjx2vQfldXMJ9OovXcGxHLb8g8wexIZp+xnquLiB3RnqJ5ZhAjhnsywFqeKteTRTBuqquJqjRX1Pw6Hi0C3pfIM2P9nXPbsaViPyOG0pvib0Uwvps8l4XtxZwTgF6pwSqMDYC/0qy93DejhBwaA3Ea5xPzBU1+2NgO+BwxtFc3VxQPE1dnfI6PAJsQ2fi5TQdcDHycZhbo2ZjYaCAXTxOJWWd2sKY4d/cD7y3ad3rN12+fQGxkc1NZu1uIZIlbLzT8Gs8G1iTmR+rwwZpYBJDtMtitplMHA1uRR0LRC8T6yJ0a/J6eVjxgfphqC1NAZHSP6jCzuy57pE8p2nd1Ip+mbnu7/4LYcObgsreZEsnmnb7ZguucTMyPrAack2lAvocoRv8OYkiVGu6juxaRLfsI1SUirk2aTdNz9OuizY+h98vKHiXKzH6yiySyV2vWvn8lMtbXAC7IPCDPAH5SfH98jO5rcBuIK3ZMDZdGMIBdinYvPlhnUX3y0wxiSc2ORQC5vAFtPI4o2ze25G0Zmcs0xG7A5iVuulAX/y5GAN5WtHnqBLo7irZ+K/BTuh8upabzrLsSI2sXZfYgP5mY/x0FbE+MqCVhIE5vTEOX/MxpJGBPYEliKc65xDwXPUpqGU8kYK1AzPddSjOXkr2N2LjgXMpfe/wSsZnAzsSexue1/DM8tWjzZYklKidT3nrzycQUz/rFz3kDmLek5sV0diZ2WvsosW/5xAq+Ox8hKmNtUnzGDiH2iE5qINsgSnS5beZGxPDOaGI7MkpYA3p38YG9E/gVzVla1a2PFV/k6xFzWEt1+ffPE4knlxLJbFN9y87VmsV7ee3iZzViS9TBzLwV4AvE0p2niTnSicTOPLdWWECmLoYSmcmbFz8jKDfp6n5i5Oy1n0qWsBmIVZWlii+xNYnN6AcXP4sXvxcrvsCmFUHhtd9TifmliS0cKu3GKsDbi5GJ136WIIb+HiPmHvv+nmaTlW4I9UkKrFObLlME6CHFz9BZfg/p83D5XPHzfHEv/l4E27/ltG7cQCxJUoWcI5YkyUAsSZKBWJIkGYglSTIQS5IkA7EkSQZiSZJkIJYkyUAsSZIMxJIkGYglSZKBWJIkA7EkSTIQS5JkIJYkSQZiSZIMxJIkyUAsSZKBWJIkGYglSTIQS5IkA7EkSQZiSZIMxJIkyUAsSZKBWJIkGYglSTIQS5IkA7EkSQZiSZJkIJYkyUAsSZIMxJIkGYglSZKBWJIkA7EkSTIQS5JkIJYkSQZiSZIMxJIkyUAsSZKBWJIkGYglSTIQS5JkIJYkSQZiSZIMxJIkyUAsSVIb/D8OLyzfAcCNEAAAAABJRU5ErkJggg==" x="510" y="215" width="482" height="210"/></svg></a>
-<nav><a href="#resenja">Rešenja</a><a href="#usluge">Usluge</a><a href="#proces">Proces</a><a href="#projekat">Vaš projekat</a><a href="#kontakt">Kontakt</a></nav>
+<nav><a href="#resenja">Rješenja</a><a href="#usluge">Usluge</a><a href="#proces">Proces</a><a href="#projekat">Vaš projekat</a><a href="#kontakt">Kontakt</a></nav>
 <button class="btn" id="kbtn" aria-label="Otvori meni"><span class="kd">Brzi meni · Ctrl K</span><span class="km"><svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 1h18M0 6h18M0 11h18" stroke="currentColor" stroke-width="2"/></svg> Meni</span></button>
 </div><span id="prog"></span></header>
 
 <main id="vrh">
 <section class="hero"><canvas id="net" aria-hidden="true"></canvas><div class="wrap">
-<span class="tag">Izrada aplikacija i tehnička rešenja</span>
-<h1>Pravimo sisteme koji<span id="rot">rade umesto vas</span></h1>
-<p class="lead">Aplikacije, web portali, online prodavnice i automatizacija po meri vašeg posla. Od ideje do pokretanja i održavanja.</p>
+<span class="tag">Izrada aplikacija i tehnička rješenja</span>
+<h1>Pravimo sisteme koji<span id="rot">rade umjesto vas</span></h1>
+<p class="lead">Aplikacije, web portali, online prodavnice i automatizacija po mjeri vašeg posla. Od ideje do pokretanja i održavanja.</p>
 <div class="ask"><input id="askin" autocomplete="off" aria-label="Šta želite da napravimo?" placeholder="Šta vam treba? Npr. aplikacija, web portal"><button type="button" class="btn p" id="go">Skiciraj projekat</button></div>
 <div id="sug" hidden></div>
 <div class="chips"><button class="chip" data-ask="Izrada aplikacija">Izrada aplikacija</button><button class="chip" data-ask="Web portal sa oglasima">Web portal</button><button class="chip" data-ask="Online prodavnica">Online prodavnica</button><button class="chip" data-ask="Automatsko pravljenje ugovora">Automatizacija</button><button class="chip" data-ask="Online zakazivanje termina">Zakazivanje termina</button><button class="chip" data-ask="Sajt za firmu">Sajt za firmu</button><button class="chip" data-ask="Izrada softvera i igara">Softver i igre</button></div>
 <p class="more"><a href="#usluge">Tražite nešto drugo? Pogledajte sve usluge</a></p>
 <div id="res" hidden aria-live="polite"></div>
-<p class="hint"><span class="kd">Pomerajte miš po mreži. Klik dodaje novi čvor.</span><span class="km">Dodirnite mrežu da dodate novi čvor.</span></p>
+<p class="hint"><span class="kd">Pomjerajte miš po mreži. Klik dodaje novi čvor.</span><span class="km">Dodirnite mrežu da dodate novi čvor.</span></p>
 </div></section>
 
 
 <section id="resenja"><div class="wrap">
 <span class="tag">Naše usluge na delu</span><h2>Pogledajte šta pravimo</h2>
-<p class="lead">Kartice sa strelicom vode do naših projekata i otvaraju se u novom tabu. Automatizacija je demo primer sa izmišljenim podacima.</p>
+<p class="lead">Kartice sa strelicom vode do naših projekata i otvaraju se u novom tabu. Automatizacija je demo primjer sa izmišljenim podacima.</p>
 <div class="tabs" role="tablist">
 <a class="chip ext" href="https://autobih.ba" target="_blank" rel="noopener">autobih.ba<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
 <a class="chip ext" href="https://tehnicki.app" target="_blank" rel="noopener">Tehnički pregled<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
 <a class="chip ext" href="https://vercel.com/njegos1/prodavnica/2jJxyU1Vh81nTPWWmxoiAP1PUCPA" target="_blank" rel="noopener">Online prodavnica<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
 <a class="chip ext" href="https://ugovori-rho.vercel.app/" target="_blank" rel="noopener">Ugovor o prodaji<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
-<a class="chip ext" href="https://procjenasteteapp.vercel.app/" target="_blank" rel="noopener">Procena štete<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
+<a class="chip ext" href="https://procjenasteteapp.vercel.app/" target="_blank" rel="noopener">Procjena štete<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
 <a class="chip ext" id="selflink" href="#" target="_blank" rel="noopener">Web sajt<span aria-hidden="true"> ↗</span><span class="sr"> (otvara se u novom tabu)</span></a>
 <button class="chip" role="tab" aria-selected="true" data-t="0">Automatizacija</button>
 </div>
@@ -165,7 +161,7 @@ footer{padding-block:36px 20px}.fcta{padding-bottom:24px}.fgrid{padding-block:24
 </div></div></div></section>
 
 <section id="usluge"><div class="wrap">
-<span class="tag">Delatnosti i usluge</span><h2>Aplikacije u centru, sve ostalo povezano</h2>
+<span class="tag">Djelatnosti i usluge</span><h2>Aplikacije u centru, sve ostalo povezano</h2>
 <div class="tools" id="filters"><input class="f" id="q" aria-label="Pretraga usluga" placeholder="Pretražite usluge"></div>
 <div class="cards" id="cards"></div><p id="none" class="lead" hidden>Nema usluge sa tim nazivom. Pišite nam, verovatno možemo pomoći.</p>
 </div></section>
@@ -173,10 +169,10 @@ footer{padding-block:36px 20px}.fcta{padding-bottom:24px}.fgrid{padding-block:24
 <section id="proces"><div class="wrap">
 <span class="tag">Kako radimo</span><h2>Od ideje do sistema u pet koraka</h2>
 <ol class="tl" id="tl"><span id="line"></span>
-<li><h3>Razgovor</h3><p>Opišete problem svojim rečima. Tehničko znanje vam ne treba.</p></li>
-<li><h3>Plan</h3><p>Dobijate opis rešenja, faze i ponudu pre nego što počnemo.</p></li>
-<li><h3>Dizajn i prototip</h3><p>Vidite ekrane i klikćete kroz njih pre programiranja.</p></li>
-<li><h3>Razvoj i testiranje</h3><p>Isporučujemo u delovima, da pratite napredak.</p></li>
+<li><h3>Razgovor</h3><p>Opišete problem svojim riječima. Tehničko znanje vam ne treba.</p></li>
+<li><h3>Plan</h3><p>Dobijate opis rješenja, faze i ponudu prije nego što počnemo.</p></li>
+<li><h3>Dizajn i prototip</h3><p>Vidite ekrane i klikćete kroz njih prije programiranja.</p></li>
+<li><h3>Razvoj i testiranje</h3><p>Isporučujemo u dijelovima, da pratite napredak.</p></li>
 <li><h3>Pokretanje i podrška</h3><p>Hosting, obuka i održavanje nakon objave.</p></li></ol>
 </div></section>
 
@@ -194,7 +190,7 @@ footer{padding-block:36px 20px}.fcta{padding-bottom:24px}.fgrid{padding-block:24
 <div class="acts"><button type="button" class="btn p" id="send">Pripremi upit</button><button type="button" class="btn" id="reset">Počni ispočetka</button></div></div></div></div>
 </div></section>
 
-<section id="pitanja"><div class="wrap"><span class="tag">Pitanja</span><h2>Pre nego što nam pišete</h2>
+<section id="pitanja"><div class="wrap"><span class="tag">Pitanja</span><h2>Prije nego što nam pišete</h2>
 <div class="chips left" id="fg" role="tablist"></div><div id="fl"></div>
 <div class="fmore"><b>Niste našli odgovor?</b><span>Napišite nam, odgovaramo na sve.</span><a class="btn p" href="#kontakt">Pošaljite pitanje</a></div>
 </div></section>
@@ -210,9 +206,9 @@ footer{padding-block:36px 20px}.fcta{padding-bottom:24px}.fgrid{padding-block:24
 <footer><div class="wrap">
 <div class="fcta"><div><h2>Imate ideju? Javite nam se.</h2><p>Ponuda stiže u roku od 24 sata od upita.</p></div><a class="btn p" href="#kontakt">Pošaljite upit</a></div>
 <div class="fgrid">
-<div><svg class="nlogo" viewBox="234 215 758 210" role="img" aria-label="Nodus"><g class="lk na"><mask id="na2" maskUnits="userSpaceOnUse" x="200" y="190" width="280" height="260"><rect x="200" y="190" width="280" height="260" fill="#fff"/><rect x="340" y="257" width="62" height="47" fill="#000"/></mask><rect mask="url(#na2)" x="248.7" y="230.6" width="129.4" height="129.4" rx="39" fill="none" stroke="#0a2a66" stroke-width="22"/><rect mask="url(#na2)" x="248.7" y="230.6" width="129.4" height="129.4" rx="39" class="run" pathLength="100" fill="none" stroke="#7ea6ff" stroke-width="22"/></g><g class="lk nb"><mask id="nb2" maskUnits="userSpaceOnUse" x="200" y="190" width="280" height="260"><rect x="200" y="190" width="280" height="260" fill="#fff"/><rect x="274" y="336" width="62" height="47" fill="#000"/></mask><rect mask="url(#nb2)" x="298" y="280" width="129.4" height="129.4" rx="39" fill="none" stroke="#2f6bff" stroke-width="22"/><rect mask="url(#nb2)" x="298" y="280" width="129.4" height="129.4" rx="39" class="run" pathLength="100" fill="none" stroke="#bcd0ff" stroke-width="22"/></g><image id="wm2" x="510" y="215" width="482" height="210"/></svg><p>Izrada aplikacija i tehnička rešenja. Od ideje do podrške na jednom mestu.</p></div>
+<div><svg class="nlogo" viewBox="234 215 758 210" role="img" aria-label="Nodus"><g class="lk na"><mask id="na2" maskUnits="userSpaceOnUse" x="200" y="190" width="280" height="260"><rect x="200" y="190" width="280" height="260" fill="#fff"/><rect x="340" y="257" width="62" height="47" fill="#000"/></mask><rect mask="url(#na2)" x="248.7" y="230.6" width="129.4" height="129.4" rx="39" fill="none" stroke="#0a2a66" stroke-width="22"/><rect mask="url(#na2)" x="248.7" y="230.6" width="129.4" height="129.4" rx="39" class="run" pathLength="100" fill="none" stroke="#7ea6ff" stroke-width="22"/></g><g class="lk nb"><mask id="nb2" maskUnits="userSpaceOnUse" x="200" y="190" width="280" height="260"><rect x="200" y="190" width="280" height="260" fill="#fff"/><rect x="274" y="336" width="62" height="47" fill="#000"/></mask><rect mask="url(#nb2)" x="298" y="280" width="129.4" height="129.4" rx="39" fill="none" stroke="#2f6bff" stroke-width="22"/><rect mask="url(#nb2)" x="298" y="280" width="129.4" height="129.4" rx="39" class="run" pathLength="100" fill="none" stroke="#bcd0ff" stroke-width="22"/></g><image id="wm2" x="510" y="215" width="482" height="210"/></svg><p>Izrada aplikacija i tehnička rješenja. Od ideje do podrške na jednom mjestu.</p></div>
 <div><h4>Usluge</h4><ul><li><button type="button" data-ask="Izrada aplikacija">Izrada aplikacija</button></li><li><button type="button" data-ask="IT podrška za firme">IT podrška</button></li><li><button type="button" data-ask="Hosting i obrada podataka">Hosting</button></li><li><button type="button" data-ask="Dizajn logotipa i identiteta">Dizajn</button></li><li><button type="button" data-ask="Marketing i društvene mreže">Marketing</button></li><li><a href="#usluge">Sve usluge</a></li></ul></div>
-<div><h4>Stranica</h4><ul><li><a href="#resenja">Rešenja</a></li><li><a href="#proces">Proces</a></li><li><a href="#pitanja">Česta pitanja</a></li><li><a href="#projekat">Konfigurator</a></li><li><a href="#kontakt">Kontakt</a></li><li><a href="https://autobih.ba" target="_blank" rel="noopener">autobih.ba</a></li></ul></div>
+<div><h4>Stranica</h4><ul><li><a href="#resenja">Rješenja</a></li><li><a href="#proces">Proces</a></li><li><a href="#pitanja">Česta pitanja</a></li><li><a href="#projekat">Konfigurator</a></li><li><a href="#kontakt">Kontakt</a></li><li><a href="https://autobih.ba" target="_blank" rel="noopener">autobih.ba</a></li></ul></div>
 <div><h4>Kontakt</h4><ul><li><small>E-mail</small><a href="mailto:info@nodus.com">info@nodus.com</a></li><li><small>Telefon</small><a href="tel:+38766735656">+387 66 735 656</a></li><li><small>Viber</small><a href="viber://chat?number=%2B38766735656">+387 66 735 656</a></li><li><small>Adresa</small>Vuka Karadžića 120</li></ul></div>
 </div>
 <div class="fbot"><span>© 2026 Nodus Sistemi. Sva prava zadržana.</span><a href="#vrh">Nazad na vrh ↑</a></div>
@@ -241,7 +237,7 @@ hero.onpointermove=e=>M=pos(e);hero.onpointerleave=()=>M={x:-999,y:-999};
 hero.onpointerdown=e=>{if(e.target.closest('.ask,button,#sug,#res'))return;const p=pos(e);N.push(node(p.x,p.y));if(N.length>140)N.shift();P.push({...p,r:0})};
 let lw=0,lh=0;new ResizeObserver(()=>{const w=cv.clientWidth,h=cv.clientHeight;if(w!==lw){lw=w;lh=h;size()}else if(h!==lh){lh=h;const d=Math.min(devicePixelRatio||1,2);H=h;cv.height=h*d;cx.setTransform(d,0,0,d,0,0);if(calm)draw()}}).observe(cv);lw=cv.clientWidth;lh=cv.clientHeight;size();
 /* rotirajući naslov */
-const words=['rade umesto vas','štede vaše vreme','ne prave redove','rastu sa vama'];let wi=0,ci=words[0].length,dir=-1;
+const words=['rade umjesto vas','štede vaše vrijeme','ne prave redove','rastu sa vama'];let wi=0,ci=words[0].length,dir=-1;
 function type(){ci+=dir;$('#rot').textContent=words[wi].slice(0,ci)||' ';let t=dir>0?65:30;if(dir>0&&ci>=words[wi].length){dir=-1;t=2200}else if(ci<=0){dir=1;wi=(wi+1)%words.length}setTimeout(type,t)}
 if(!calm)setTimeout(type,2400);
 /* demo tabovi */
@@ -255,11 +251,11 @@ $$('.step').forEach((e,i)=>{const f=Math.max(0,Math.min(1,x-i)),d=f>=1;e.style.s
 addEventListener('scroll',flowScroll,{passive:true});addEventListener('resize',flowScroll);flowScroll();
 $('#selflink').href=location.href.split('#')[0];
 /* usluge */
-const S=[['Razvoj','Izrada aplikacija','Osnovna delatnost. Web i poslovne aplikacije, automatizacija i tehnička rešenja po meri.'],
+const S=[['Razvoj','Izrada aplikacija','Osnovna djelatnost. Web i poslovne aplikacije, automatizacija i tehnička rješenja po mjeri.'],
 ['Razvoj','Web portali','Portali, oglasnici i platforme sa korisničkim nalozima.'],['Razvoj','Softver i igre','Izdavanje softvera i računarskih igara.'],
-['Infrastruktura','Hosting i obrada podataka','Smeštaj sajtova i aplikacija, obrada podataka.'],['Infrastruktura','IT podrška','Pomoć korisnicima i održavanje softvera i sistema.'],['Infrastruktura','Upravljanje opremom','Vođenje računarske opreme i sistema.'],
+['Infrastruktura','Hosting i obrada podataka','Smještaj sajtova i aplikacija, obrada podataka.'],['Infrastruktura','IT podrška','Pomoć korisnicima i održavanje softvera i sistema.'],['Infrastruktura','Upravljanje opremom','Vođenje računarske opreme i sistema.'],
 ['Kreativa','Dizajn','Vizuelni identitet i dizajn ekrana.'],['Kreativa','Marketing','Kampanje i nastup na internetu.'],['Kreativa','Video i foto','Snimanje i fotografija za vašu firmu.'],['Kreativa','Oglasni prostor','Prodaja i zakup oglasnog prostora.'],
-['Poslovanje','IT konsalting','Savet koju tehnologiju uvesti i kako.'],['Poslovanje','Poslovni konsalting','Pomoć u organizaciji i planiranju posla.'],['Poslovanje','Istraživanje tržišta','Podaci pre nego što uložite novac.'],['Poslovanje','Edukacija','Obuke za zaposlene i pojedince.'],['Poslovanje','Online trgovina','Prodaja preko interneta.'],['Poslovanje','Poslovne pomoćne usluge','Podrška svakodnevnom radu firme.']];
+['Poslovanje','IT konsalting','Savjet koju tehnologiju uvesti i kako.'],['Poslovanje','Poslovni konsalting','Pomoć u organizaciji i planiranju posla.'],['Poslovanje','Istraživanje tržišta','Podaci prije nego što uložite novac.'],['Poslovanje','Edukacija','Obuke za zaposlene i pojedince.'],['Poslovanje','Online trgovina','Prodaja preko interneta.'],['Poslovanje','Poslovne pomoćne usluge','Podrška svakodnevnom radu firme.']];
 $('#cards').innerHTML=S.map((s,i)=>`<article class="card${i?'':' core'}" data-g="${s[0]}"><small>${s[0]}</small><h3>${s[1]}</h3><p>${s[2]}</p></article>`).join('');
 let grp='Sve';const plain=s=>s.toLowerCase().replace(/đ/g,'dj').normalize('NFD').replace(/[̀-ͯ]/g,'');
 function filt(){let n=0;$$('.card').forEach(c=>{const ok=(grp==='Sve'||c.dataset.g===grp)&&plain(c.textContent).includes(plain($('#q').value));c.hidden=!ok;n+=ok});$('#none').hidden=n>0}
@@ -272,25 +268,25 @@ addEventListener('scroll',scroll,{passive:true});scroll();
 /* konfigurator */
 const def=(c,e)=>{const a=[...c,...e];a.n=c.length;return a};
 const K={
-'Web aplikacija':def(['Prijava i korisnički nalozi','Uloge i dozvole pristupa','Početna tabla sa pregledom','Admin panel','Baza podataka','Pretraga i filteri','Obaveštenja e-mailom','Mobilni prikaz','Zaštita podataka','Hosting i podrška'],['Izvoz u PDF i Excel','Izveštaji i statistika','Uvoz podataka iz Excela','Evidencija izmena','Povezivanje sa drugim sistemima','Online plaćanje','Više jezika','Rezervne kopije','Uputstvo za korisnike']),
-'Zakazivanje':def(['Kalendar slobodnih termina','Izbor usluge','Potvrda e-mailom','Podsetnik pre termina','Otkazivanje i pomeranje','Evidencija klijenata','Radno vreme i praznici','Admin panel','Mobilni prikaz'],['SMS obaveštenja','Izbor radnika ili lokacije','Online plaćanje ili avans','Lista čekanja','Izveštaji i statistika','Ocene klijenata','Uvoz u Google ili Outlook kalendar','Više lokacija']),
-'Automatizacija':def(['Prikupljanje podataka iz forme','Automatski dokumenti u PDF-u','Slanje e-mailom','Podsetnici i rokovi','Zadaci za tim','Evidencija i istorija','Šabloni dokumenata','Admin panel'],['Odobravanje u više koraka','Uvoz iz Excela','Povezivanje sa drugim programima','Izveštaji','Obaveštenja u realnom vremenu','Rezervne kopije','Korisnički nalozi']),
-'Web portal':def(['Korisnički nalozi','Objavljivanje oglasa ili sadržaja','Kategorije','Pretraga i filteri','Slike i galerija','Poruke među korisnicima','Moderacija sadržaja','Admin panel','Vidljivost na Google-u','Mobilni prikaz'],['Paketi i naplata oglasa','Izdvojeni oglasi','Imenik firmi','Sačuvani i omiljeni oglasi','Obaveštenja o novim oglasima','Prijava neprimerenog sadržaja','Statistika pregleda','Deljenje na društvenim mrežama','Prikaz na mapi']),
-'Online prodavnica':def(['Katalog proizvoda','Korpa i naručivanje','Online plaćanje','Dostava i cene dostave','Korisnički nalozi','Zalihe','Potvrda porudžbine e-mailom','Pretraga i filteri','Admin panel','Mobilni prikaz'],['Popusti i promo kodovi','Ocene i recenzije','Lista želja','Računi u PDF-u','Povezivanje sa kurirskim službama','Izveštaji prodaje','Podsetnik za napuštenu korpu','Vidljivost na Google-u']),
+'Web aplikacija':def(['Prijava i korisnički nalozi','Uloge i dozvole pristupa','Početna tabla sa pregledom','Admin panel','Baza podataka','Pretraga i filteri','Obavještenja e-mailom','Mobilni prikaz','Zaštita podataka','Hosting i podrška'],['Izvoz u PDF i Excel','Izvještaji i statistika','Uvoz podataka iz Excela','Evidencija izmjena','Povezivanje sa drugim sistemima','Online plaćanje','Više jezika','Rezervne kopije','Uputstvo za korisnike']),
+'Zakazivanje':def(['Kalendar slobodnih termina','Izbor usluge','Potvrda e-mailom','Podsjetnik prije termina','Otkazivanje i pomjeranje','Evidencija klijenata','Radno vrijeme i praznici','Admin panel','Mobilni prikaz'],['SMS obavještenja','Izbor radnika ili lokacije','Online plaćanje ili avans','Lista čekanja','Izvještaji i statistika','Ocjene klijenata','Uvoz u Google ili Outlook kalendar','Više lokacija']),
+'Automatizacija':def(['Prikupljanje podataka iz forme','Automatski dokumenti u PDF-u','Slanje e-mailom','Podsetnici i rokovi','Zadaci za tim','Evidencija i istorija','Šabloni dokumenata','Admin panel'],['Odobravanje u više koraka','Uvoz iz Excela','Povezivanje sa drugim programima','Izvještaji','Obavještenja u realnom vremenu','Rezervne kopije','Korisnički nalozi']),
+'Web portal':def(['Korisnički nalozi','Objavljivanje oglasa ili sadržaja','Kategorije','Pretraga i filteri','Slike i galerija','Poruke među korisnicima','Moderacija sadržaja','Admin panel','Vidljivost na Google-u','Mobilni prikaz'],['Paketi i naplata oglasa','Izdvojeni oglasi','Imenik firmi','Sačuvani i omiljeni oglasi','Obavještenja o novim oglasima','Prijava neprimjerenog sadržaja','Statistika pregleda','Dijeljenje na društvenim mrežama','Prikaz na mapi']),
+'Online prodavnica':def(['Katalog proizvoda','Korpa i naručivanje','Online plaćanje','Dostava i cijene dostave','Korisnički nalozi','Zalihe','Potvrda porudžbine e-mailom','Pretraga i filteri','Admin panel','Mobilni prikaz'],['Popusti i promo kodovi','Ocjene i recenzije','Lista želja','Računi u PDF-u','Povezivanje sa kurirskim službama','Izvještaji prodaje','Podsjetnik za napuštenu korpu','Vidljivost na Google-u']),
 'Softver i igre':def(['Ideja i scenario','Dizajn ekrana','Programiranje','Testiranje','Izdavanje','Održavanje'],['Prototip','Grafika i zvuk','Prijava igrača ili korisnika','Rang liste','Ažuriranja','Više jezika','Statistika korišćenja','Podrška korisnicima','Priprema za prodavnice aplikacija']),
-'Hosting i podaci':def(['Smeštaj sajta','Domen','E-mail na vašem domenu','SSL sertifikat','Rezervne kopije','Nadzor dostupnosti','Zaštita od napada','Tehnička podrška'],['Obrada podataka','Preseljenje sajta','Ubrzavanje učitavanja','Prostor za fajlove','Obnova nakon kvara','Izveštaji o radu','Veći saobraćaj po potrebi']),
-'IT podrška':def(['Prijava problema','Podrška na daljinu','Podrška za softver','Održavanje sistema','Ažuriranja','Rezervne kopije','Zaštita naloga','Obuka korisnika'],['Evidencija zahteva','Mesečni izveštaj','Dogovoren odziv','Nadzor sistema']),
-'Oprema i sistemi':def(['Popis opreme','Vođenje sistema','Nadzor rada','Podešavanje','Ažuriranje sistema','Rezervne kopije','Nalozi zaposlenih','Izveštaj o stanju'],['Nabavka opreme','Garancije i rokovi','Mrežna podešavanja','Plan zamene opreme']),
-'IT konsalting':def(['Analiza stanja','Pregled postojećih alata','Izbor tehnologije','Procena troškova','Plan uvođenja','Bezbednost','Obuka tima'],['Procena rizika','Plan digitalizacije','Zaštita podataka','Izbor dobavljača','Praćenje uvođenja']),
+'Hosting i podaci':def(['Smještaj sajta','Domen','E-mail na vašem domenu','SSL sertifikat','Rezervne kopije','Nadzor dostupnosti','Zaštita od napada','Tehnička podrška'],['Obrada podataka','Preseljenje sajta','Ubrzavanje učitavanja','Prostor za fajlove','Obnova nakon kvara','Izvještaji o radu','Veći saobraćaj po potrebi']),
+'IT podrška':def(['Prijava problema','Podrška na daljinu','Podrška za softver','Održavanje sistema','Ažuriranja','Rezervne kopije','Zaštita naloga','Obuka korisnika'],['Evidencija zahtjeva','Mjesečni izvještaj','Dogovoren odziv','Nadzor sistema']),
+'Oprema i sistemi':def(['Popis opreme','Vođenje sistema','Nadzor rada','Podešavanje','Ažuriranje sistema','Rezervne kopije','Nalozi zaposlenih','Izvještaj o stanju'],['Nabavka opreme','Garancije i rokovi','Mrežna podešavanja','Plan zamjene opreme']),
+'IT konsalting':def(['Analiza stanja','Pregled postojećih alata','Izbor tehnologije','Procjena troškova','Plan uvođenja','Sigurnost','Obuka tima'],['Procjena rizika','Plan digitalizacije','Zaštita podataka','Izbor dobavljača','Praćenje uvođenja']),
 'Dizajn':def(['Logo','Boje i pismo','Vizit karte','Dizajn sajta','Štampani materijal','Objave za mreže','Pravila korišćenja brenda'],['Dizajn aplikacije','Ambalaža','Prezentacije','Baneri','Ikonice','Animacije']),
-'Marketing':def(['Analiza ciljne grupe','Plan kampanje','Društvene mreže','Online oglasi','Tekstovi','Vidljivost na Google-u','Kalendar objava','Izveštaji'],['E-mail poruke','Praćenje posetilaca','Promotivne akcije','Video sadržaj','Oglasni prostor']),
+'Marketing':def(['Analiza ciljne grupe','Plan kampanje','Društvene mreže','Online oglasi','Tekstovi','Vidljivost na Google-u','Kalendar objava','Izvještaji'],['E-mail poruke','Praćenje posjetilaca','Promotivne akcije','Video sadržaj','Oglasni prostor']),
 'Video i foto':def(['Fotografisanje','Snimanje videa','Montaža','Kratki klipovi za mreže','Snimci proizvoda','Obrada fotografija','Predaja u više formata'],['Scenario','Muzika i titlovi','Promotivni spot','Predstavljanje firme','Fotografije tima','Arhiva materijala']),
-'Oglasni prostor':def(['Izbor pozicije','Izrada banera','Trajanje zakupa','Cene i paketi','Izveštaji'],['Ciljna grupa','Zamena materijala','Rezervacija termina','Pregled pozicija','Dogovor o prikazu']),
-'Istraživanje':def(['Anketa','Analiza kupaca','Analiza konkurencije','Pregled ponude','Izveštaj','Preporuke'],['Intervjui','Veličina tržišta','Analiza cena','Grafikoni','Sažetak za upravu','Naredni koraci']),
-'Konsalting':def(['Analiza posla','Analiza procesa','Poslovni plan','Organizacija rada','Digitalizacija','Praćenje'],['Ciljevi i pokazatelji','Procena troškova i prihoda','Plan rasta','Obuka rukovodilaca']),
-'Edukacija':def(['Rad na računaru','Obuka za softver','Obuka tima','Individualno','Materijali','Vežbe'],['Radionice uživo','Online obuka','Potvrda o završetku','Praćenje napretka','Bezbednost na internetu']),
-'Poslovna pomoć':def(['Unos podataka','Priprema papira','Administracija','Evidencije'],['Sređivanje dokumenata','Priprema tabela','Priprema izveštaja','Sređivanje arhive','Podsetnici o rokovima','Po potrebi']),
-'Po dogovoru':def(['Razgovor o ideji','Predlog rešenja','Ponuda','Podrška'],['Plan rada','Rokovi','Probni period'])};
+'Oglasni prostor':def(['Izbor pozicije','Izrada banera','Trajanje zakupa','Cijene i paketi','Izvještaji'],['Ciljna grupa','Zamjena materijala','Rezervacija termina','Pregled pozicija','Dogovor o prikazu']),
+'Istraživanje':def(['Anketa','Analiza kupaca','Analiza konkurencije','Pregled ponude','Izvještaj','Preporuke'],['Intervjui','Veličina tržišta','Analiza cijena','Grafikoni','Sažetak za upravu','Naredni koraci']),
+'Konsalting':def(['Analiza posla','Analiza procesa','Poslovni plan','Organizacija rada','Digitalizacija','Praćenje'],['Ciljevi i pokazatelji','Procjena troškova i prihoda','Plan rasta','Obuka rukovodilaca']),
+'Edukacija':def(['Rad na računaru','Obuka za softver','Obuka tima','Individualno','Materijali','Vježbe'],['Radionice uživo','Online obuka','Potvrda o završetku','Praćenje napretka','Sigurnost na internetu']),
+'Poslovna pomoć':def(['Unos podataka','Priprema papira','Administracija','Evidencije'],['Sređivanje dokumenata','Priprema tabela','Priprema izvještaja','Sređivanje arhive','Podsetnici o rokovima','Po potrebi']),
+'Po dogovoru':def(['Razgovor o ideji','Predlog rješenja','Ponuda','Podrška'],['Plan rada','Rokovi','Probni period'])};
 const DEV=['Web aplikacija','Zakazivanje','Automatizacija','Web portal','Online prodavnica','Softver i igre'];
 const core=k=>K[k].slice(0,K[k].n);
 const kinds=Object.keys(K);let kind=kinds[0];const sel=new Set(core(kinds[0]));
@@ -300,7 +296,7 @@ let when='';const groupOf=k=>Object.keys(G).find(g=>G[g].includes(k));let tab=gr
 function pickKind(t){if(K[t]!==K[kind]){sel.clear();core(t).forEach(f=>sel.add(f))}kind=t;feats()}
 function kindList(){chips('#grp',Object.keys(G),g=>g===tab,g=>{tab=g;kindList()});chips('#kind',G[tab],t=>t===kind,pickKind)}
 function feats(){tab=groupOf(kind);kindList();chips('#feat',[...new Set([...K[kind],...sel])],t=>sel.has(t),t=>sel.has(t)?sel.delete(t):sel.add(t))}
-function whenList(){chips('#when',['Što pre','Za 1 do 3 meseca','Nije hitno'],t=>t===when,t=>when=when===t?'':t)}
+function whenList(){chips('#when',['Što prije','Za 1 do 3 mjeseca','Nije hitno'],t=>t===when,t=>when=when===t?'':t)}
 feats();whenList();
 let shown=new Set();
 function build(){const a=$('#arch');a.innerHTML='';$('#core').textContent=kind;
@@ -316,14 +312,14 @@ $('#reset').onclick=()=>{kind=kinds[0];sel.clear();core(kind).forEach(f=>sel.add
 const go=id=>$(id).scrollIntoView({behavior:calm?'auto':'smooth'});
 const ideas=[
 ['Izrada aplikacija','Web aplikacija','programiranj aplikacij kod sistem rjesenj resenj',['Korisnički nalozi','Admin panel','Mobilni prikaz','Hosting i podrška']],
-['Online zakazivanje termina','Zakazivanje','zakaz termin rezerv salon frizer ordinacija doktor tehnick pregled',['Korisnički nalozi','Obaveštenja','Admin panel','Mobilni prikaz']],
+['Online zakazivanje termina','Zakazivanje','zakaz termin rezerv salon frizer ordinacija doktor tehnick pregled',['Korisnički nalozi','Obavještenja','Admin panel','Mobilni prikaz']],
 ['Automatsko pravljenje ugovora','Automatizacija','ugovor dokument pdf kupoprod prodaj auto vozil papir',['PDF dokumenti','Admin panel','Mobilni prikaz']],
-['Automatsko slanje ponuda i faktura','Automatizacija','ponud faktur mail email automat naplat',['PDF dokumenti','Obaveštenja','Statistika','Admin panel']],
+['Automatsko slanje ponuda i faktura','Automatizacija','ponud faktur mail email automat naplat',['PDF dokumenti','Obavještenja','Statistika','Admin panel']],
 ['Web portal sa oglasima','Web portal','portal oglas auto nekretnin posao vijest vest',['Korisnički nalozi','Admin panel','Mobilni prikaz','Hosting i podrška']],
-['Online prodavnica','Online prodavnica','prodavnic shop trgovin prodaj webshop narudzb proizvod',['Online plaćanje','Korisnički nalozi','Obaveštenja','Admin panel','Mobilni prikaz']],
-['Aplikacija za procenu štete na autu','Web aplikacija','stet procen auto osiguran vozil',['PDF dokumenti','Admin panel','Mobilni prikaz']],
+['Online prodavnica','Online prodavnica','prodavnic shop trgovin prodaj webshop narudzb proizvod',['Online plaćanje','Korisnički nalozi','Obavještenja','Admin panel','Mobilni prikaz']],
+['Aplikacija za procjenu štete na autu','Web aplikacija','stet procen procjen auto osiguran vozil',['PDF dokumenti','Admin panel','Mobilni prikaz']],
 ['Sajt za firmu','Web aplikacija','sajt stranic web firm prezentac',['Mobilni prikaz','Admin panel','Hosting i podrška']],
-['Evidencija klijenata i poslova','Web aplikacija','evidenc klijent baza magacin zalih radnik crm',['Korisnički nalozi','Statistika','Admin panel','Obaveštenja']],
+['Evidencija klijenata i poslova','Web aplikacija','evidenc klijent baza magacin zalih radnik crm',['Korisnički nalozi','Statistika','Admin panel','Obavještenja']],
 ['IT podrška za firme','IT podrška','podrsk pomoc softver program sistem odrzavanj'],
 ['Upravljanje računarskom opremom','Oprema i sistemi','oprem upravljanj sistem server nadzor'],
 ['Hosting i obrada podataka','Hosting i podaci','hosting domen server email podac obrada backup kopij smestaj'],
@@ -331,15 +327,15 @@ const ideas=[
 ['Marketing i društvene mreže','Marketing','marketing reklam kampanj instagram facebook mrez objav promocij'],
 ['Video i foto snimanje','Video i foto','video foto snimanj fotograf klip montaz dron spot slik'],
 ['Zakup oglasnog prostora','Oglasni prostor','oglasn prostor baner zakup reklam'],
-['IT konsalting','IT konsalting','konsalting savjet savet tehnologij bezbjedn bezbedn digitaliz'],
-['Poslovni konsalting','Konsalting','poslovn konsalting plan organizac savjet savet biznis'],
+['IT konsalting','IT konsalting','konsalting savjet savjet tehnologij bezbjedn bezbedn digitaliz'],
+['Poslovni konsalting','Konsalting','poslovn konsalting plan organizac savjet savjet biznis'],
 ['Istraživanje tržišta','Istraživanje','istrazivanj trzist anket analiz konkurenc kupac'],
 ['Edukacija i obuke','Edukacija','edukac obuk kurs skol cas ucenj trening'],
 ['Izrada softvera i igara','Softver i igre','softver igra igric igre game program aplikac'],
 ['Poslovne pomoćne usluge','Poslovna pomoć','pomocn administrac unos kucanj dokumentac']];
 function match(t){const w=plain(t).split(/\W+/).filter(x=>x.length>2);return ideas.map(i=>{const k=(plain(i[0])+' '+i[2]).split(' ');return[i,w.filter(a=>k.some(b=>b.length>2&&(a.startsWith(b)||b.startsWith(a)))).length]}).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]).map(x=>x[0])}
 const inp=$('#askin'),sug=$('#sug'),res=$('#res');let timer;
-const pick=['Izrada aplikacija','Web portal sa oglasima','Online prodavnica','Automatsko pravljenje ugovora','Online zakazivanje termina','Sajt za firmu','Izrada softvera i igara','Evidencija klijenata i poslova','Automatsko slanje ponuda i faktura','Aplikacija za procenu štete na autu'].map(n=>ideas.find(i=>i[0]===n));
+const pick=['Izrada aplikacija','Web portal sa oglasima','Online prodavnica','Automatsko pravljenje ugovora','Online zakazivanje termina','Sajt za firmu','Izrada softvera i igara','Evidencija klijenata i poslova','Automatsko slanje ponuda i faktura','Aplikacija za procjenu štete na autu'].map(n=>ideas.find(i=>i[0]===n));
 function suggest(){const t=inp.value.trim(),m=match(t);sug.innerHTML='';
 const list=[...new Set([...m,...pick])];
 list.forEach(i=>{const b=document.createElement('button');b.type='button';b.innerHTML=`<span>${i[0]}</span><small>${i[1]}</small>`;b.onclick=()=>{inp.value=i[0];sketch(i[0],i)};sug.append(b)});sug.hidden=false;sug.scrollTop=0}
@@ -356,7 +352,7 @@ const recl=el('b','Preporučujemo da razmislite i o ovome (kliknite da dodate)')
 const ol=el('ol');(DEV.includes(kind)?['Razgovor o detaljima','Ponuda u roku od 24 sata','Prototip ekrana','Razvoj i testiranje','Pokretanje i podrška']:['Razgovor o potrebama','Predlog i ponuda (u roku od 24 sata)','Izvođenje','Predaja i podrška']).forEach(s=>ol.append(el('li',s)));
 const acts=el('div','','acts');[['Pripremi upit','btn p','#kontakt'],['Doradi skicu','btn','#projekat']].forEach(a=>{const b=el('button',a[0],a[1]);b.type='button';b.onclick=()=>go(a[2]);acts.append(b)});
 const x=el('button','Zatvori','btn');x.type='button';x.onclick=()=>{res.hidden=true;inp.value='';inp.focus()};acts.append(x);
-res.append(el('span','Prva skica: '+kind,'tag'),el('h3',t),el('b','Osnovni delovi ('+K[kind].n+')'),mods,recl,extra,el('b','Koraci'),ol,acts);res.scrollIntoView({behavior:calm?'auto':'smooth',block:'nearest'})},calm?0:1250)}
+res.append(el('span','Prva skica: '+kind,'tag'),el('h3',t),el('b','Osnovni dijelovi ('+K[kind].n+')'),mods,recl,extra,el('b','Koraci'),ol,acts);res.scrollIntoView({behavior:calm?'auto':'smooth',block:'nearest'})},calm?0:1250)}
 function submit(){const t=inp.value.trim();if(t)sketch(t);else{inp.focus();suggest()}}
 $('#go').onclick=submit;inp.oninput=()=>{res.hidden=true;clearTimeout(timer);suggest()};inp.onfocus=()=>{if(res.hidden)suggest()};
 inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();submit()}if(e.key==='Escape')sug.hidden=true;if(e.key==='ArrowDown'){e.preventDefault();sug.querySelector('button')?.focus()}};
@@ -365,31 +361,31 @@ $('#copy').onclick=()=>{const fail=()=>{$('#sum').select();$('#cmsg').textConten
 $('#wm2').setAttribute('href',$('#wm').getAttribute('href'));
 /* pitanja */
 const FAQ={'Početak':[
-['Da li moram znati šta tačno želim?','Ne. Dovoljno je da opišete šta vas usporava u poslu ili šta želite da ponudite klijentima. Rešenje predlažemo mi, a vi birate šta vam odgovara.'],
-['Kako izgleda prvi razgovor?','Opišete nam problem svojim rečima. Mi postavljamo pitanja o poslu i korisnicima, a zatim dobijate predlog rešenja sa koracima i ponudu, pre nego što bilo šta počne. Ponuda stiže u roku od 24 sata od vašeg upita.'],
-['Radite li samo aplikacije?','Izrada aplikacija je naša osnovna delatnost. Uz nju radimo web portale, online prodavnice, hosting, IT podršku, dizajn, marketing, video i foto, konsalting i edukaciju. Sve usluge su u sekciji iznad.'],
-['Radite li sa klijentima van mog grada?','Da. Radimo online sa klijentima iz cele Bosne i Hercegovine i regiona. Sastanci idu na daljinu, a uživo po dogovoru.']],
+['Da li moram znati šta tačno želim?','Ne. Dovoljno je da opišete šta vas usporava u poslu ili šta želite da ponudite klijentima. Rješenje predlažemo mi, a vi birate šta vam odgovara.'],
+['Kako izgleda prvi razgovor?','Opišete nam problem svojim riječima. Mi postavljamo pitanja o poslu i korisnicima, a zatim dobijate predlog rješenja sa koracima i ponudu, prije nego što bilo šta počne. Ponuda stiže u roku od 24 sata od vašeg upita.'],
+['Radite li samo aplikacije?','Izrada aplikacija je naša osnovna djelatnost. Uz nju radimo web portale, online prodavnice, hosting, IT podršku, dizajn, marketing, video i foto, konsalting i edukaciju. Sve usluge su u sekciji iznad.'],
+['Radite li sa klijentima van mog grada?','Da. Radimo online sa klijentima iz cijele Bosne i Hercegovine i regiona. Sastanci idu na daljinu, a uživo po dogovoru.']],
 'Izrada':[
-['Mogu li da vidim projekat pre nego što bude gotov?','Da. Prvo dobijate prototip ekrana, pa isporuku u delovima, da možete da pratite napredak i ranije kažete šta treba promeniti.'],
-['Mogu li da dodam nove stvari tokom izrade?','Možete. Pre izmene dogovaramo kako utiče na rok i cenu, da ništa ne bude iznenađenje.'],
+['Mogu li da vidim projekat prije nego što bude gotov?','Da. Prvo dobijate prototip ekrana, pa isporuku u dijelovima, da možete da pratite napredak i ranije kažete šta treba promijeniti.'],
+['Mogu li da dodam nove stvari tokom izrade?','Možete. Prije izmjene dogovaramo kako utiče na rok i cijenu, da ništa ne bude iznenađenje.'],
 ['Hoće li sajt ili aplikacija raditi i na telefonu?','Sajtove i web aplikacije pravimo tako da se prilagode telefonu, tabletu i računaru.'],
-['Možete li povezati novo rešenje sa onim što već koristim?','Često da. Pošaljite nam opis programa koje koristite, pa proverimo šta je moguće povezati.'],
-['Imate li primere svog rada?','Da. Naša platforma je autobih.ba, auto oglasnik za Bosnu i Hercegovinu. Na ovoj stranici možete isprobati i demo primere.']],
+['Možete li povezati novo rješenje sa onim što već koristim?','Često da. Pošaljite nam opis programa koje koristite, pa provjerimo šta je moguće povezati.'],
+['Imate li primjere svog rada?','Da. Naša platforma je autobih.ba, auto oglasnik za Bosnu i Hercegovinu. Na ovoj stranici možete isprobati i demo primjere.']],
 'Cena i vlasništvo':[
-['Koliko košta projekat?','Zavisi od obima i zahteva. Pošaljite upit ili sažetak iz konfiguratora, a ponudu sa svim stavkama dobijate u roku od 24 sata.'],
-['Kako se plaća?','Način plaćanja dogovaramo za svaki projekat i upisujemo ga u ponudu pre početka rada.'],
+['Koliko košta projekat?','Zavisi od obima i zahtjeva. Pošaljite upit ili sažetak iz konfiguratora, a ponudu sa svim stavkama dobijate u roku od 24 sata.'],
+['Kako se plaća?','Način plaćanja dogovaramo za svaki projekat i upisujemo ga u ponudu prije početka rada.'],
 ['Čiji je izvorni kod nakon isporuke?','Vaš. Nakon isporuke izvorni kod pripada vama, kao klijentu.']],
-'Posle objave':[
-['Šta se dešava posle objave?','Projekat ne ostavljamo samog. Možemo da ga hostujemo, održavamo i pružamo podršku, prema onome što vam treba.'],
-['Nudite li održavanje?','Da. Birate mesečni paket održavanja ili podršku po pozivu, kad vam zatreba. Možete i da kombinujete.'],
-['Možete li da hostujete moj sajt ili aplikaciju?','Da. Hosting i obrada podataka su deo naše ponude, uključujući e-mail na vašem domenu i rezervne kopije.'],
+'Poslije objave':[
+['Šta se dešava poslije objave?','Projekat ne ostavljamo samog. Možemo da ga hostujemo, održavamo i pružamo podršku, prema onome što vam treba.'],
+['Nudite li održavanje?','Da. Birate mjesečni paket održavanja ili podršku po pozivu, kad vam zatreba. Možete i da kombinujete.'],
+['Možete li da hostujete moj sajt ili aplikaciju?','Da. Hosting i obrada podataka su dio naše ponude, uključujući e-mail na vašem domenu i rezervne kopije.'],
 ['Šta ako nešto prestane da radi?','Javite nam putem e-maila, telefona ili Vibera. Rok odziva dogovaramo u okviru izabranog paketa podrške.']]};
 let fgrp='Početak';
 function faq(){$('#fg').innerHTML='';Object.keys(FAQ).forEach(g=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=g;b.setAttribute('aria-pressed',g===fgrp);b.onclick=()=>{fgrp=g;faq()};$('#fg').append(b)});
 $('#fl').innerHTML='';FAQ[fgrp].forEach((q,n)=>{const d=document.createElement('details');if(!n)d.open=true;const s=document.createElement('summary');s.textContent=q[0];const p=document.createElement('p');p.textContent=q[1];d.append(s,p);$('#fl').append(d)})}
 faq();
 /* brzi meni */
-const menu=[['Rešenja i demo','#resenja'],['Usluge','#usluge'],['Proces','#proces'],['Konfigurator','#projekat'],['Česta pitanja','#pitanja'],['Kontakt','#kontakt'],['Na vrh','#vrh']],pal=$('#pal');
+const menu=[['Rješenja i demo','#resenja'],['Usluge','#usluge'],['Proces','#proces'],['Konfigurator','#projekat'],['Česta pitanja','#pitanja'],['Kontakt','#kontakt'],['Na vrh','#vrh']],pal=$('#pal');
 function list(){$('#cmds').innerHTML='';menu.filter(m=>plain(m[0]).includes(plain($('#pq').value))).forEach(m=>{const b=document.createElement('button');b.textContent=m[0];b.onclick=()=>{pal.close();go(m[1])};$('#cmds').append(b)})}
 function open(){$('#pq').value='';list();pal.open||pal.showModal()}$('#kbtn').onclick=open;$('#pq').oninput=list;
 $('#pq').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();const b=$('#cmds button');b&&b.click()}};
