@@ -30,8 +30,10 @@ nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;color:var(
 #net{position:absolute;inset:0;width:100%;height:100%}
 .hero .wrap{position:relative;pointer-events:none}.hero a,.hero .ask,.hero button,#sug,#res{pointer-events:auto}
 .hero h1{font-size:clamp(2.5rem,8vw,5.6rem);font-weight:800}
-#rot{display:block;min-height:1.1em;font-size:calc((100vw - 32px)/9.8);background:linear-gradient(90deg,var(--b),var(--a) 55%,var(--hot));-webkit-background-clip:text;background-clip:text;color:transparent}
+#rot{display:block;min-height:1.1em;font-size:calc((100vw - 36px)/9.3);background:linear-gradient(90deg,var(--b),var(--a) 55%,var(--hot));-webkit-background-clip:text;background-clip:text;color:transparent}
 @media(min-width:900px){#rot{font-size:1em}}
+@media(max-width:899px){.hero h1{font-size:min(4.6rem,11.8vw)}}
+@media(max-width:600px){.hero{padding-block:64px 48px}.hero .tag{margin-bottom:30px}#rot{margin-top:.18em}.hero .wrap .lead{margin-top:34px}}
 #rot::after{content:"_";color:var(--b);animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
 .hero .lead{margin:18px auto 30px}
 .ask{display:flex;gap:8px;max-width:620px;margin:auto;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px;box-shadow:0 20px 80px rgba(47,107,255,.18)}
@@ -237,7 +239,7 @@ hero.onpointermove=e=>M=pos(e);hero.onpointerleave=()=>M={x:-999,y:-999};
 hero.onpointerdown=e=>{if(e.target.closest('.ask,button,#sug,#res'))return;const p=pos(e);N.push(node(p.x,p.y));if(N.length>140)N.shift();P.push({...p,r:0})};
 let lw=0,lh=0;new ResizeObserver(()=>{const w=cv.clientWidth,h=cv.clientHeight;if(w!==lw){lw=w;lh=h;size()}else if(h!==lh){lh=h;const d=Math.min(devicePixelRatio||1,2);H=h;cv.height=h*d;cx.setTransform(d,0,0,d,0,0);if(calm)draw()}}).observe(cv);lw=cv.clientWidth;lh=cv.clientHeight;size();
 /* rotirajući naslov */
-const words=['rade umjesto vas','štede vaše vrijeme','ne prave redove','rastu sa vama'];let wi=0,ci=words[0].length,dir=-1;
+const words=['rade umjesto vas','štede vrijeme','ne prave redove','rastu sa vama'];let wi=0,ci=words[0].length,dir=-1;
 function type(){ci+=dir;$('#rot').textContent=words[wi].slice(0,ci)||' ';let t=dir>0?65:30;if(dir>0&&ci>=words[wi].length){dir=-1;t=2200}else if(ci<=0){dir=1;wi=(wi+1)%words.length}setTimeout(type,t)}
 if(!calm)setTimeout(type,2400);
 /* demo tabovi */
